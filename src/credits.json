@@ -176,6 +176,20 @@
           },
           "image": "artists/house-of-paper.webp",
           "imageAlt": "House of Paper graphic"
+        },
+        {
+          "slug": "gryt-run-club",
+          "name": "GRYT Run Club",
+          "url": "https://grytrunclub.com",
+          "discipline": "Community run club",
+          "base": "Pittsburgh",
+          "bio": "GRYT Run Club is a free running group in Pittsburgh’s South Hills, founded by Laura and Nick Merich. Every Saturday at 7 AM, walkers, joggers, and racers start together on the Montour Trail, and the run ends when the last person finishes. Runners send in a song when they RSVP, and it goes on that week’s playlist.",
+          "backed": null,
+          "source": null,
+          "links": {
+            "Website": "https://grytrunclub.com",
+            "Instagram": "https://www.instagram.com/grytrunclub/"
+          }
         }
       ]
     },
