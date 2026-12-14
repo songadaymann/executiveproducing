@@ -227,17 +227,24 @@
           }
         },
         {
-          "slug": "as-i-am",
-          "name": "A.S. I Am",
+          "slug": "ahmed-sirour",
+          "name": "Ahmed Sirour: A.S. I Am",
           "url": "https://ahmedsirour.com",
-          "discipline": "Audio biography, by Ahmed Sirour",
-          "bio": "A.S. I Am is Ahmed Sirour’s life told in sound: true stories from the Brooklyn musician’s travels, work, and relationships, set to music he composed, produced, and mixed himself. Part Two, with Marcelo Lima as interviewer, picks up in 2002 and runs through 2013 across 30 tracks and three and a half hours.",
-          "backed": "Executive producer of Part Two, as its Bandcamp page credits him.",
+          "discipline": "Audio biography",
+          "base": "Brooklyn",
+          "bio": "Ahmed Sirour is a Brooklyn keyboardist, composer, and producer who taught himself piano by ear in his twenties and later earned a master’s in audio production in London. His records run through soul, jazz, house, and Brazilian grooves. A.S. I Am is his life told in sound: true stories from his travels, work, and relationships, set to music he composed, produced, mixed, and mastered himself.",
+          "backed": "Executive-produced A.S. I Am, Part Two: a 30-track audio memoir of Ahmed’s life from 2002 to 2013, told as interviews over an original score and released in three sets at Bandcamp listening parties in October 2026.",
           "source": "https://ahmedsirour.bandcamp.com/album/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-two-set-1-of-3",
           "links": {
             "Website": "https://ahmedsirour.com",
             "Part One": "https://ahmedsirour.com/album/3747030/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-one",
-            "Part Two": "https://ahmedsirour.bandcamp.com/album/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-two-set-1-of-3"
+            "Instagram": "https://www.instagram.com/ahmedsirour/",
+            "Bandcamp": "https://ahmedsirour.bandcamp.com"
+          },
+          "embed": {
+            "type": "bandcamp",
+            "id": "album=1517316999",
+            "title": "A.S. I Am, Part Two (Set 1 of 3), by Ahmed Sirour"
           },
           "image": "artists/ahmed-sirour.webp",
           "imageAlt": "Cover of A.S. I Am, Part Two: a collage of photos of Ahmed inside a silhouette"
@@ -400,29 +407,6 @@
       },
       "image": "artists/iman-europe.webp",
       "imageAlt": "Iman Europe with long braids in blue light"
-    },
-    {
-      "slug": "ahmed-sirour",
-      "name": "Ahmed Sirour",
-      "role": "Executive Producer",
-      "work": "A.S. I Am, Part Two",
-      "discipline": "Keyboardist, composer, producer",
-      "base": "Brooklyn",
-      "bio": "Ahmed Sirour is a Brooklyn keyboardist, composer, and producer who taught himself piano by ear in his twenties and later earned a master’s in audio production in London. His records run through soul, jazz, house, and Brazilian grooves, and he produces, mixes, and masters all of it himself.",
-      "backed": "Executive-produced A.S. I Am, Part Two: a 30-track audio memoir of Ahmed’s life from 2002 to 2013, told as interviews over an original score and released in three sets at Bandcamp listening parties in October 2026.",
-      "source": "https://ahmedsirour.bandcamp.com/album/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-two-set-1-of-3",
-      "links": {
-        "Website": "https://ahmedsirour.com",
-        "Instagram": "https://www.instagram.com/ahmedsirour/",
-        "Bandcamp": "https://ahmedsirour.bandcamp.com"
-      },
-      "embed": {
-        "type": "bandcamp",
-        "id": "album=1517316999",
-        "title": "A.S. I Am, Part Two (Set 1 of 3), by Ahmed Sirour"
-      },
-      "image": "artists/ahmed-sirour.webp",
-      "imageAlt": "Cover of A.S. I Am, Part Two: a collage of photos of Ahmed inside a silhouette"
     },
     {
       "slug": "maceagon-voyce",
