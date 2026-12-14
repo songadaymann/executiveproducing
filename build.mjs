@@ -75,6 +75,10 @@ function renderCard(c, photo) {
           </div>`;
 }
 
+// A link that shows under a name without opening it. `topLink` names one of the entry's links.
+const nameLink = (label, url) => `<a class="name-link" href="${esc(url)}" rel="noopener" target="_blank">${esc(label)} ↗</a>`;
+const topLink = (c) => (c.topLink ? nameLink(c.topLink, c.links[c.topLink]) : '');
+
 // The credits that roll large: role on one side of the centre axis, name on the other.
 async function renderCredit(c) {
   const photo = await media(c.image);
@@ -83,7 +87,8 @@ async function renderCredit(c) {
         <details>
           <summary${photo ? ` data-peek="${esc(photo)}"` : ''}>
             <span class="credit-role">${esc(c.role)}${c.work ? `<span class="work">${esc(c.work)}</span>` : ''}</span>
-            <span class="credit-name">${esc(c.name)}</span>
+            <span class="credit-name">${esc(c.name)}</span>${c.topLink ? `
+            <span class="credit-link">${topLink(c)}</span>` : ''}
           </summary>
           ${renderCard(c, photo)}
         </details>
@@ -91,18 +96,18 @@ async function renderCredit(c) {
 }
 
 // A compact row that opens the same card. Under the name, a credit shows its role and work;
-// a project (anything with a url) shows its domain.
+// a project (anything with a url) links its domain.
 async function renderEntry(c) {
   const photo = await media(c.image);
   const sub = c.url
-    ? `<span class="entry-domain">${esc(host(c.url))}</span>`
+    ? nameLink(host(c.url), c.url)
     : `<span class="entry-role">${esc(c.role)}</span>${c.work ? `<span class="work">${esc(c.work)}</span>` : ''}`;
   return `
             <li class="entry" id="${esc(c.slug)}">
               <details>
                 <summary${photo ? ` data-peek="${esc(photo)}"` : ''}>
                   <span class="entry-name">${esc(c.name)}</span>
-                  <span class="entry-sub">${sub}</span>
+                  <span class="entry-sub">${sub}${c.topLink ? `<span class="entry-link">${topLink(c)}</span>` : ''}</span>
                 </summary>
                 ${renderCard(c, photo)}
               </details>

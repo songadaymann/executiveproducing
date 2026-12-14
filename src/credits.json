@@ -132,6 +132,7 @@
           "bio": "Turntable describes itself as a music organization tool and social curation space. Amaya Lim, a San Francisco musician, developer, and music writer, is building it. For now there’s a waitlist.",
           "backed": null,
           "source": null,
+          "topLink": "Prospect",
           "links": {
             "Website": "https://turntable.fyi",
             "Prospect": "https://www.prospect.art/artists/amaya-lim"
@@ -236,6 +237,7 @@
           "bio": "Ahmed Sirour is a Brooklyn keyboardist, composer, and producer who taught himself piano by ear in his twenties and later earned a master’s in audio production in London. His records run through soul, jazz, house, and Brazilian grooves. A.S. I Am is his life told in sound: true stories from his travels, work, and relationships, set to music he composed, produced, mixed, and mastered himself.",
           "backed": "Executive-produced A.S. I Am, Part Two: a 30-track audio memoir of Ahmed’s life from 2002 to 2013, told as interviews over an original score and released in three sets at Bandcamp listening parties in October 2026.",
           "source": "https://ahmedsirour.bandcamp.com/album/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-two-set-1-of-3",
+          "topLink": "Prospect",
           "links": {
             "Website": "https://ahmedsirour.com",
             "Part One": "https://ahmedsirour.com/album/3747030/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-one",
@@ -265,6 +267,7 @@
       "bio": "LATASHÁ is a Brooklyn-raised, Los Angeles-based rapper and singer whose songs move between boom-bap, club music, jazz, and Afro-diasporic sound. She runs the creative company TOPIA, home to her TASH55 universe, and in September 2026 she released OUT HERE, a nine-track concept album about remaking yourself and her first full-length since 2017.",
       "backed": "Put $100,000 behind TASH55, and funds In Process, the platform she created for artists to document their work as it happens. Its team list credits him as executive producer.",
       "source": "https://www.decential.io/articles/the-modern-gala-how-latasha-and-cy-lee-are-meming-patronage-into-existence",
+      "topLink": "Prospect",
       "links": {
         "Website": "https://www.callmelatasha.com",
         "Instagram": "https://www.instagram.com/callmelatasha",
@@ -316,10 +319,10 @@
       "bio": "Jonathan Mann has written and recorded a song every day since January 1, 2009, which earned him a Guinness World Record. He also makes games, including WAMP (We All Make A Platformer), where everyone builds a room and then plays everyone else’s. He made this website.",
       "backed": "One of the roughly thirty artists C.Y. and Carl work with through Music Nerd. C.Y. is also a friend and mentor.",
       "source": "https://musicnerds.substack.com/p/music-nerd-platform-update-cb9",
+      "topLink": "Song A Day Studio",
       "links": {
-        "Song A Day": "https://songaday.studio",
-        "WAMP": "https://wamp.land/",
-        "Donate": "https://songaday.studio/#donate"
+        "Song A Day Studio": "https://songaday.studio/#donate",
+        "WAMP": "https://wamp.land/"
       },
       "embed": null,
       "image": "artists/jonathan-mann.webp",
@@ -359,6 +362,7 @@
       "bio": "Rae Isla grew up on Bainbridge Island playing classical cello, went to Berklee on a vocal scholarship, and now writes folk, indie rock, and alt-country in Los Angeles. She calls herself a modern-day traveling bard. Her albums are Another Life (2021) and New Frontier (2024), recorded in Mexico City, and she sang the title song for the film Ezra.",
       "backed": "Has been her executive producer for about three years, across her records, videos, and live shows. He’s also on the supporter list for New Frontier.",
       "source": "https://raeisla.bandcamp.com/album/new-frontier",
+      "topLink": "Prospect",
       "links": {
         "Website": "https://raeisla.com/",
         "Instagram": "https://www.instagram.com/raeisla/",
@@ -498,8 +502,10 @@
       "bio": "Fridays at The Park is a circle of musician friends who write, record, mix, master, and release a new song every Friday, with a rotating cast that has included guitarist and skater Ray Barbee. They’ve put out three seasons of those songs as The Park. As a nonprofit it also fiscally sponsors other artists, so gifts to them are tax-deductible.",
       "backed": null,
       "source": null,
+      "topLink": "fridaysatthepark.org",
       "links": {
         "Website": "https://thepark.wtf/",
+        "fridaysatthepark.org": "https://fridaysatthepark.org/",
         "Instagram": "https://www.instagram.com/fridaysatthepark/"
       },
       "embed": {
@@ -566,6 +572,7 @@
       "bio": "Vivid Fever Dreams makes alternative electronic music that pairs indie-pop melody with bass music and dubstep, working as a producer, DJ, and saxophonist. The project in the works with C.Y. and Carl is called Dream Sequence.",
       "backed": "One of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd.",
       "source": "https://musicnerds.substack.com/p/music-nerd-platform-update-cb9",
+      "topLink": "Prospect",
       "links": {
         "Website": "https://vividfeverdreams.xyz",
         "Instagram": "https://www.instagram.com/vividfeverdreams/",
@@ -591,6 +598,7 @@
       "bio": "Black Dave (Dave Curry) grew up in Charleston playing bass in punk and hardcore bands before he started producing and rapping. His music runs trap, nu-metal, and punk through anime, sneaker, and streetwear culture. In 2025, as Black Dave MK2, he made an album in 45 days whose title is an entire anime premise about piloting a Gundam. Now he’s writing Yung Swordsman, an original manga that crosses the form with American streetwear and hip-hop. It’s set in a five-story building where every floor is its own story, from a murder mystery to a fight, inside a bigger one that opens up at the top.",
       "backed": "One of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd. C.Y. is also on the supporter list for the 2025 album.",
       "source": "https://blackdavemk2.bandcamp.com/album/that-time-i-found-an-abandoned-mech-and-it-turned-out-to-be-a-gundam-and-i-became-the-greatest-pilot-in-the-universe",
+      "topLink": "Prospect",
       "links": {
         "Website": "https://blackdave.xyz/",
         "Instagram": "https://www.instagram.com/blackdave.xyz/",
@@ -615,6 +623,7 @@
       "bio": "Matt Monday is a hip-hop artist, producer, and creative director who builds worlds out of music, anime, and live events. He founded Project Phäros, an anime-inspired art collection and story world illustrated by PSSYPPL, with Black Dave as co-creative director. Its characters descend from a tribe that wields black light, and the art draws on hip-hop, streetwear, sneakers, and gaming.",
       "backed": null,
       "source": null,
+      "topLink": "Prospect",
       "links": {
         "X": "https://x.com/MuseByMonday",
         "Project Phäros": "https://x.com/projpharos",
