@@ -406,22 +406,6 @@ h1 {
 .credit details[open] .credit-name { color: var(--accent); }
 .credit details[open] .credit-name::after { transform: rotate(45deg); color: var(--accent); }
 
-/* A link that shows under a name without opening it. */
-.name-link {
-  display: inline-block;
-  padding: 3px 0;
-  font-size: 14px;
-  line-height: 1.4;
-  color: var(--muted);
-  text-decoration: underline;
-  text-decoration-color: var(--faint);
-  text-underline-offset: 4px;
-  transition: color 0.2s, text-decoration-color 0.2s;
-}
-.name-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
-.credit-link { grid-column: 2; margin-top: 4px; }
-.entry-link { flex-basis: 100%; }
-
 /* With a mouse, the credit under the pointer stays lit and the rest fall back. */
 @media (hover: hover) and (pointer: fine) {
   .credits:has(summary:hover) .credit:not(:has(summary:hover)) details:not([open]) summary { opacity: 0.36; }
@@ -759,7 +743,6 @@ main.end::after { content: none; }
 
   .credit summary { grid-template-columns: 1fr; text-align: center; row-gap: 6px; }
   .credit-role { text-align: center; }
-  .credit-link { grid-column: 1; margin-top: 0; }
 
   /* No room for the centre axis here, so an open credit stacks the way the compact rows' cards do, inside a box. */
   .credit-card { grid-template-columns: 92px minmax(0, 1fr); column-gap: 16px; row-gap: 16px; align-items: center; }
