@@ -17,17 +17,17 @@ No install step and no keys. The build is a Node script (`build.mjs`, Node 20+) 
 
 Everything on the page comes from [`src/credits.json`](src/credits.json):
 
-- `cy`: the title card, liner notes, facts, quote, and contact links.
+- `cy`: the title card, About text, facts, quote, and contact links.
 - `credits`: the handful of artists that roll large, in order. `role` and `work` are the left column, `name` the right. `backed` and `source` say what C.Y. funded and where it's documented. `embed` is an optional player (`spotify` with an id like `album/…`, `bandcamp` with `album=…`, `youtube` with a video id).
 - `moreCredits`: every other artist, same fields, shown as two columns of compact rows under the `moreCreditsLabel` heading. Move an entry between the two lists to promote or demote it.
 - `projects`: the "Projects & Documentaries" groups. An item takes the same fields as a credit, minus `role` and `work`, plus a `url` whose domain shows under the name.
-- `interviews`: the "In conversation" section.
+- `interviews`: the "In conversation" section. An item without a `youtube` id shows as a link card; give it an `image` for a cover photo.
 
 Then run `npm run build`.
 
 ## How it's built
 
-A Node script renders the JSON into one static HTML page, with a little vanilla JS for the players, the top bar that tracks which section you're in, the photo that follows your pointer, and the "Roll credits" button. Cloudflare Workers static assets serves it (`wrangler.jsonc`).
+A Node script renders the JSON into one static HTML page, with a little vanilla JS for the players, the top bar that tracks which section you're in, and the photo that follows your pointer. Cloudflare Workers static assets serves it (`wrangler.jsonc`).
 
 ## Publishing
 

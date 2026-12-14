@@ -136,7 +136,7 @@ const pathways = approach.pathways.map(({ title, invitation, steps }) => `
           <ol class="pathway-steps" role="list" style="--n:${steps.length}">${steps.map((step, i) => `<li style="--i:${i}">${esc(step)}</li>`).join('')}</ol>
         </div>`).join('');
 
-const sections = [['approach', 'Approach'], ['credits', 'Credits'], ['about', 'About'], ['projects', 'Projects'], ['interviews', 'Interviews'], ['contact', 'Contact']];
+const sections = [['approach', 'Approach'], ['credits', 'Credits'], ['projects', 'Projects'], ['about', 'About'], ['interviews', 'Interviews'], ['contact', 'Contact']];
 const navLinks = sections.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join('');
 
 const projectGroups = (await Promise.all(data.projects.map(async ({ group, items }) => `
@@ -145,19 +145,21 @@ const projectGroups = (await Promise.all(data.projects.map(async ({ group, items
           ${await renderColumns(items)}
         </div>`))).join('');
 
-const reels = data.interviews.map((r) => `
+const reels = (await Promise.all(data.interviews.map(async (r) => {
+  const photo = await media(r.image);
+  return `
       <figure class="reel reveal">
         ${r.youtube
           ? `<div class="embed" data-type="youtube" data-id="${esc(r.youtube)}" data-title="${esc(r.title)}"></div>`
-          : `<a class="reel-link" href="${esc(r.url)}" rel="noopener" target="_blank"><span class="reel-read">${esc(r.linkText ?? 'Read')} ↗</span><span class="label">${esc(host(r.url))}</span></a>`}
+          : `<a class="reel-link${photo ? ' has-image' : ''}" href="${esc(r.url)}" rel="noopener" target="_blank">${photo ? `<img src="${esc(photo)}" alt="" loading="lazy" decoding="async">` : ''}<span class="reel-read">${esc(r.linkText ?? 'Read')} ↗</span><span class="label">${esc(host(r.url))}</span></a>`}
         <figcaption>
           <h3><a href="${esc(r.url)}" rel="noopener" target="_blank">${esc(r.title)}</a></h3>
           <p>${esc(r.description)}</p>
         </figcaption>
-      </figure>`).join('');
+      </figure>`;
+}))).join('');
 
 const facts = cy.facts.map(([k, v]) => `<div><dt class="label">${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
-const background = cy.background.map(esc).join('<br>');
 const notes = cy.notes.map((p) => `<p>${esc(p)}</p>`).join('\n          ');
 
 const jsonLd = {
@@ -199,7 +201,6 @@ const html = `<!doctype html>
       <span class="bar-name" aria-hidden="true">${esc(cy.name)}</span>
     </a>
     <ul class="bar-links" role="list">${navLinks}</ul>
-    <button class="button bar-roll roll-button" type="button"><span class="dot" aria-hidden="true"></span><span class="roll-label">Roll credits</span></button>
     <span class="bar-progress" aria-hidden="true"></span>
   </nav>
 
@@ -213,7 +214,6 @@ const html = `<!doctype html>
       </div>
     </div>
     <div class="titles-bottom">
-      <button class="button primary roll-button" type="button"><span class="dot" aria-hidden="true"></span><span class="roll-label">Roll credits</span></button>
       <a class="button" href="#approach">The approach ↓</a>
       <a class="button" href="#credits">The credits ↓</a>
     </div>
@@ -234,7 +234,7 @@ const html = `<!doctype html>
     <section class="section" id="credits" aria-labelledby="credits-title">
       <div class="section-head reveal">
         <p class="label slate">Starring</p>
-        <h2 id="credits-title">The credits</h2>
+        <h2 id="credits-title">Patronage Artists</h2>
         <p>${esc(data.creditsIntro)}</p>
         <p class="featured-credits">C.Y. works with ${featuredCredits}, and 20+ more.</p>
       </div>
@@ -246,26 +246,6 @@ const html = `<!doctype html>
       </div>
     </section>
 
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="section-head reveal">
-        <p class="label slate">Liner notes</p>
-        <h2 id="about-title">About C.Y.</h2>
-      </div>
-      <div class="notes reveal">
-        <div class="notes-text">
-          ${notes}
-        </div>
-        <dl class="facts">
-          ${facts}
-          <div><dt class="label">In shorthand</dt><dd>${background}</dd></div>
-        </dl>
-      </div>
-      <figure class="quote reveal">
-        <blockquote>${esc(cy.quote.text)}</blockquote>
-        <figcaption class="label">${esc(cy.quote.cite)}</figcaption>
-      </figure>
-    </section>
-
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="section-head reveal">
         <h2 id="projects-title">Projects &amp; Documentaries</h2>
@@ -274,9 +254,26 @@ const html = `<!doctype html>
       </div>
     </section>
 
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-head reveal">
+        <h2 id="about-title">About C.Y.</h2>
+      </div>
+      <div class="notes reveal">
+        <div class="notes-text">
+          ${notes}
+        </div>
+        <dl class="facts">
+          ${facts}
+        </dl>
+      </div>
+      <figure class="quote reveal">
+        <blockquote>${esc(cy.quote.text)}</blockquote>
+        <figcaption class="label">${esc(cy.quote.cite)}</figcaption>
+      </figure>
+    </section>
+
     <section class="section" id="interviews" aria-labelledby="interviews-title">
       <div class="section-head reveal">
-        <p class="label slate">Bonus features</p>
         <h2 id="interviews-title">In conversation</h2>
       </div>
       <div class="reels">${reels}

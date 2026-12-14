@@ -6,11 +6,6 @@
     "imageAlt": "C.Y. Lee holding up an ice cream cone on a sidewalk",
     "description": "C.Y. Lee is a Seattle music nerd and patron who executive-produces the work of independent musicians, filmmakers, dancers, and photographers.",
     "lede": "A Seattle music nerd who pays for the work <strong>before it exists</strong>: albums, short films, tours, residencies, podcasts, and books by independent artists.",
-    "background": [
-      "BYSO, MIT, WMBR",
-      "MSFT, NASDAQ, SAFE",
-      "BTC, NFT, DAF"
-    ],
     "notes": [
       "Growing up, C.Y. Lee was surrounded by music. His father was a concert pianist from Hong Kong, his mother a music scholar, and his sister became a professional violinist; he played piano and cello. Then he chose technology. At MIT, college radio and DJing in the late ’80s pulled him into house and hip-hop.",
       "He wrote software at Apple, worked on what became Outlook at Microsoft, and joined RealNetworks in 1999, just as Napster was turning the record business upside down. How music moves from artists to listeners, and how money moves back, has occupied him ever since.",
@@ -216,6 +211,22 @@
             "Instagram": "https://www.instagram.com/newwavedoc",
             "Criterion Channel": "https://www.criterionchannel.com/new-wave"
           }
+        },
+        {
+          "slug": "as-i-am",
+          "name": "A.S. I Am",
+          "url": "https://ahmedsirour.com",
+          "discipline": "Audio biography, by Ahmed Sirour",
+          "bio": "A.S. I Am is Ahmed Sirour’s life told in sound: true stories from the Brooklyn musician’s travels, work, and relationships, set to music he composed, produced, and mixed himself. Part Two, with Marcelo Lima as interviewer, picks up in 2002 and runs through 2013 across 30 tracks and three and a half hours.",
+          "backed": "Executive producer of Part Two, as its Bandcamp page credits him.",
+          "source": "https://ahmedsirour.bandcamp.com/album/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-two-set-1-of-3",
+          "links": {
+            "Website": "https://ahmedsirour.com",
+            "Part One": "https://ahmedsirour.com/album/3747030/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-one",
+            "Part Two": "https://ahmedsirour.bandcamp.com/album/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-two-set-1-of-3"
+          },
+          "image": "artists/ahmed-sirour.webp",
+          "imageAlt": "Cover of A.S. I Am, Part Two: a collage of photos of Ahmed inside a silhouette"
         }
       ]
     }
@@ -570,11 +581,11 @@
       "slug": "black-dave",
       "name": "Black Dave",
       "role": "Featuring",
-      "work": null,
-      "discipline": "Rapper, producer, DJ",
+      "work": "Yung Swordsman",
+      "discipline": "Rapper, producer, DJ, manga writer",
       "base": "Charleston, SC",
-      "bio": "Black Dave (Dave Curry) grew up in Charleston playing bass in punk and hardcore bands before he started producing and rapping. His music runs trap, nu-metal, and punk through anime, sneaker, and streetwear culture. In 2025, as Black Dave MK2, he made an album in 45 days whose title is an entire anime premise about piloting a Gundam.",
-      "backed": "One of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd. C.Y. is also on the supporter list for that album.",
+      "bio": "Black Dave (Dave Curry) grew up in Charleston playing bass in punk and hardcore bands before he started producing and rapping. His music runs trap, nu-metal, and punk through anime, sneaker, and streetwear culture. In 2025, as Black Dave MK2, he made an album in 45 days whose title is an entire anime premise about piloting a Gundam. Now he’s writing Yung Swordsman, an original manga that crosses the form with American streetwear and hip-hop. It’s set in a five-story building where every floor is its own story, from a murder mystery to a fight, inside a bigger one that opens up at the top.",
+      "backed": "One of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd. C.Y. is also on the supporter list for the 2025 album.",
       "source": "https://blackdavemk2.bandcamp.com/album/that-time-i-found-an-abandoned-mech-and-it-turned-out-to-be-a-gundam-and-i-became-the-greatest-pilot-in-the-universe",
       "links": {
         "Website": "https://blackdave.xyz/",
@@ -588,6 +599,22 @@
       },
       "image": "artists/black-dave.webp",
       "imageAlt": "Album cover: a figure standing before a giant robot in blue light"
+    },
+    {
+      "slug": "matt-monday",
+      "name": "Matt Monday",
+      "role": "Featuring",
+      "work": "Project Phäros",
+      "discipline": "Artist, producer, creative director",
+      "base": "Charleston, SC",
+      "bio": "Matt Monday is a Charleston hip-hop artist, producer, and creative director. He founded Project Phäros, an anime-inspired art collection and story world illustrated by PSSYPPL, with Black Dave as co-creative director. Its characters descend from a tribe that wields black light, and the art draws on hip-hop, streetwear, sneakers, and gaming.",
+      "backed": null,
+      "source": null,
+      "links": {
+        "X": "https://x.com/MuseByMonday",
+        "Project Phäros": "https://x.com/projpharos",
+        "Interview": "https://og.rarible.com/blog/project-pharos/"
+      }
     },
     {
       "slug": "forrest-mortifee",
@@ -619,6 +646,13 @@
       "url": "https://soundoffractures.substack.com/p/new-forms-001-an-interview-with-patron",
       "youtube": "qjnyBvzHuVg",
       "description": "Sound of Fractures sits down with C.Y. in Detroit to ask what patronage in music could look like."
+    },
+    {
+      "title": "On the difficult conversations around music and money",
+      "url": "https://musicx.substack.com/p/on-the-difficult-conversations-around",
+      "youtube": null,
+      "linkText": "Listen",
+      "description": "On the MUSIC x podcast, C.Y. and William Morgan of Restless Egg compare two ways to fund culture: giving the money away, and investing it."
     },
     {
       "title": "The Modern Gala",

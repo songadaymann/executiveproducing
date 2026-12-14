@@ -135,9 +135,6 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 2px soli
 }
 .bar-links a[aria-current]::after { transform: scaleX(1); }
 
-.bar .bar-roll { display: none; min-height: 32px; padding: 0 14px; font-size: 11px; }
-.scrolled .bar .bar-roll { display: inline-flex; }
-
 /* How far through the page you are, drawn along the bar's bottom edge. */
 .bar-progress {
   position: absolute;
@@ -245,12 +242,6 @@ h1 {
   transition: color 0.2s, background-color 0.2s, border-color 0.2s;
 }
 .button:hover { border-color: var(--accent); color: var(--accent); }
-.button .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
-.button.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-.button.primary:hover { background: var(--accent-bright); border-color: var(--accent-bright); color: var(--bg); }
-.button.primary .dot { background: var(--bg); box-shadow: none; }
-.rolling .button .dot { animation: blink 1s steps(2, start) infinite; }
-@keyframes blink { to { visibility: hidden; } }
 
 /* The titles come up one after another, the way they would on screen. */
 @media (prefers-reduced-motion: no-preference) {
@@ -276,7 +267,7 @@ h1 {
   height: 1px;
   background: linear-gradient(90deg, transparent, var(--faint) 20%, var(--faint) 80%, transparent);
 }
-#about, #interviews { background: var(--bg-tint); }
+#about { background: var(--bg-tint); }
 
 .section-head {
   max-width: 1100px;
@@ -588,7 +579,7 @@ h1 {
 .entry .credit-backed, .entry .credit-card .links { margin-top: 0; }
 .entry .embed { max-width: none; }
 
-/* ---------- Liner notes ---------- */
+/* ---------- About ---------- */
 
 .notes {
   max-width: 1100px;
@@ -637,8 +628,8 @@ h1 {
   max-width: 1100px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: clamp(24px, 3vw, 36px);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 345px), 1fr));
+  gap: clamp(32px, 4vw, 48px) clamp(24px, 3vw, 36px);
 }
 .reel { margin: 0; }
 .reel h3 { margin: 16px 0 6px; font-family: var(--serif); font-weight: 400; font-size: 27px; line-height: 1.1; }
@@ -658,6 +649,14 @@ h1 {
 .reel-link:hover { border-color: var(--accent); }
 .reel-read { font: italic 400 38px/1 var(--serif); }
 .reel-link .label { transition: color 0.2s; }
+/* With a cover photo, the words move to the bottom corner over a dark fade. */
+.reel-link.has-image { position: relative; place-content: end start; justify-items: start; gap: 5px; padding: 12px 16px; overflow: hidden; }
+.reel-link.has-image > * { position: relative; }
+.reel-link.has-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.reel-link.has-image::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(transparent 60%, rgba(0, 0, 0, 0.8)); }
+.reel-link.has-image span { z-index: 2; }
+.reel-link.has-image .reel-read { font-size: 24px; }
+.reel-link.has-image .label { color: var(--ink); }
 
 /* ---------- End card ---------- */
 
@@ -703,7 +702,6 @@ main.end::after { content: none; }
 .js .reveal.seen { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .js .reveal { opacity: 1; transform: none; transition: none; }
-  .roll-button { display: none !important; }
 }
 
 /* ---------- Narrow screens ---------- */
@@ -727,9 +725,6 @@ main.end::after { content: none; }
   .scrolled .bar-links::-webkit-scrollbar { display: none; }
   .bar-links a { padding: 14px 0; }
   .bar-links a::after { bottom: 8px; }
-  /* Just the light on the button; its name stays for screen readers. */
-  .bar .bar-roll { flex: none; width: 36px; min-height: 36px; padding: 0; justify-content: center; }
-  .bar-roll .roll-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
 @media (max-width: 720px) {
@@ -739,10 +734,9 @@ main.end::after { content: none; }
   .portrait { order: -1; width: 124px; height: 124px; margin-bottom: 8px; }
   .lede { max-width: 30em; text-align: center; }
 
-  /* The main button on its own row, the two links side by side under it. */
+  /* The two links side by side. */
   .titles-bottom { display: grid; grid-template-columns: repeat(2, auto); justify-content: center; gap: 10px; }
   .titles-bottom .button { justify-content: center; padding: 0 16px; letter-spacing: 0.18em; }
-  .titles-bottom .primary { grid-column: 1 / -1; justify-self: center; padding: 0 24px; }
 
   .pathways { grid-template-columns: 1fr; }
   .pathway-steps { font-size: 17px; }
