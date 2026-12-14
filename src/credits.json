@@ -488,7 +488,8 @@
         "Instagram": "https://www.instagram.com/errorgardener/"
       },
       "embed": null,
-      "image": null
+      "image": "artists/trevor-m-banta.jpg",
+      "imageAlt": "Trevor M. Banta playing a bass guitar in a studio, in black and white"
     },
     {
       "slug": "fridays-at-the-park",
@@ -640,7 +641,8 @@
         "Instagram": "https://www.instagram.com/forrestmortifee/"
       },
       "embed": null,
-      "image": null
+      "image": "artists/forrest-mortifee.jpg",
+      "imageAlt": "A speaker at a podium beside a big screen reading “Welcome to The Ascension Service”"
     }
   ],
   "interviews": [
