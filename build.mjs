@@ -298,6 +298,7 @@ await writeFile(path.join(dist, 'index.html'), html);
 for (const file of ['styles.css', 'app.js', 'favicon.svg', 'og.png']) {
   if (existsSync(path.join(root, 'src', file))) await cp(path.join(root, 'src', file), path.join(dist, file));
 }
+if (existsSync(path.join(root, 'src/photos'))) await cp(path.join(root, 'src/photos'), path.join(dist, 'photos'), { recursive: true });
 await writeFile(path.join(dist, '404.html'), `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cut</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&family=Instrument+Serif&display=swap"><link rel="stylesheet" href="/styles.css"></head>

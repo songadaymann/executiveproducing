@@ -488,7 +488,8 @@
         "Instagram": "https://www.instagram.com/errorgardener/"
       },
       "embed": null,
-      "image": null
+      "imageUrl": "/photos/trevor-m-banta.jpg",
+      "imageAlt": "Trevor M. Banta playing a bass guitar in a studio, in black and white"
     },
     {
       "slug": "fridays-at-the-park",
@@ -623,7 +624,9 @@
         "Project Phäros": "https://x.com/projpharos",
         "Interview": "https://og.rarible.com/blog/project-pharos/",
         "Prospect": "https://www.prospect.art/artists/matt-monday"
-      }
+      },
+      "imageUrl": "/photos/matt-monday.jpg",
+      "imageAlt": "Matt Monday smiling in a studio, in a black T-shirt"
     },
     {
       "slug": "forrest-mortifee",
@@ -640,7 +643,8 @@
         "Instagram": "https://www.instagram.com/forrestmortifee/"
       },
       "embed": null,
-      "image": null
+      "imageUrl": "/photos/forrest-mortifee.jpg",
+      "imageAlt": "A speaker at a podium beside a big screen reading “Welcome to The Ascension Service”"
     }
   ],
   "interviews": [

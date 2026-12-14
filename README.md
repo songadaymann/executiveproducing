@@ -21,7 +21,7 @@ Everything on the page comes from [`src/credits.json`](src/credits.json):
 - `credits`: the handful of artists that roll large, in order. `role` and `work` are the left column, `name` the right. `backed` and `source` say what C.Y. funded and where it's documented. `embed` is an optional player (`spotify` with an id like `album/…`, `bandcamp` with `album=…`, `youtube` with a video id).
 - `moreCredits`: every other artist, same fields, shown as two columns of compact rows under the `moreCreditsLabel` heading. Move an entry between the two lists to promote or demote it.
 - `projects`: the "Projects & Documentaries" groups. An item takes the same fields as a credit, minus `role` and `work`, plus a `url` whose domain shows under the name.
-- A credit or project without an `image` can use an `imageUrl`, a square photo loaded from its owner's site.
+- A credit or project without an `image` can use an `imageUrl`, a square photo loaded from its owner's site, or `/photos/<name>.jpg` for one of the few kept in `src/photos/`.
 - `interviews`: the "In conversation" section. An item without a `youtube` id shows as a link card; give it an `image` (a file in `private-assets/`) or an `imageUrl` (loaded from its own site) for a cover photo. `imagePosition` picks which part of a tall photo shows.
 
 Then run `npm run build`.
@@ -36,7 +36,7 @@ Pushing to `main` publishes the site. Cloudflare watches this repo and runs `npm
 
 ## Photos
 
-Photos aren't in this repo (see [ASSETS.md](ASSETS.md)). The shared copy lives in a private Cloudflare R2 bucket, and on your machine they sit in the ignored `private-assets/` folder.
+Apart from the three in `src/photos/`, photos aren't in this repo (see [ASSETS.md](ASSETS.md)). The shared copy lives in a private Cloudflare R2 bucket, and on your machine they sit in the ignored `private-assets/` folder.
 
 - `npm run build` uses whatever is in `private-assets/`. Without photos the site still builds, just without them.
 - `npm run deploy`, which is what Cloudflare runs, downloads any photo the site uses that isn't there. If one can't be found it stops before publishing and lists the files, so the live site can't lose its photos by accident.

@@ -23,7 +23,7 @@ Unless a row says otherwise, these are licensed under [CC BY 4.0](https://creati
 
 None.
 
-## 4. Not ours and not licensed: never in the repo
+## 4. Not ours and not licensed: never in the repo, except as noted in section 6
 
 These live in the ignored `private-assets/` folder. They were downloaded on October 22, 2026, from each artist's own pages and profiles, to show each credit, and remain their owners'. `build.mjs` copies them into the deployed site when they're present. Without them the site builds with no photos. The shared copy is in a private Cloudflare R2 bucket, which the automatic build reads; `npm run photos:push` and `npm run photos:pull` copy files to and from it (see the README).
 
@@ -50,7 +50,7 @@ The players in each credit are embedded from Spotify, Bandcamp, and YouTube and 
 
 ## Never commit
 
-Ripped songs or videos, press, stock, or Getty photos, photos or likenesses of real people, other NFT collections' art, screenshots of commercial software, the source files of paid asset packs, voice models with noncommercial terms, and personal data.
+Ripped songs or videos, press, stock, or Getty photos, photos or likenesses of real people (except those listed in section 6), other NFT collections' art, screenshots of commercial software, the source files of paid asset packs, voice models with noncommercial terms, and personal data.
 
 ## 5. Not ours: loaded from their owners' sites
 
@@ -63,3 +63,13 @@ Nothing is copied here or into the deployed site. If the owner takes an image do
 | "In conversation" videos | YouTube thumbnails | `i.ytimg.com` |
 | "In conversation", MUSIC x | Still from the podcast video, the episode page's share image | `substackcdn.com` |
 | "In conversation", The Modern Gala | Portrait of LATASHÁ, the article's share image; the photographer is not recorded | `static1.squarespace.com` (Decential) |
+
+## 6. Not ours: included by exception
+
+Jonathan Mann approved keeping these in the repo on December 14, 2026, as relayed by Jade. They are not open-licensed: all rights stay with their owners, and the CC BY and MIT licenses don't cover them. Jade supplied all three, cropped to 480px; the photographers are not recorded.
+
+| Path | What it is |
+| --- | --- |
+| `src/photos/forrest-mortifee.jpg` | The Ascension Service on stage |
+| `src/photos/matt-monday.jpg` | Matt Monday in a studio |
+| `src/photos/trevor-m-banta.jpg` | Trevor M. Banta playing bass |
