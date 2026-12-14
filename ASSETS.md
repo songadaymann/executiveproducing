@@ -60,6 +60,7 @@ Nothing is copied here or into the deployed site. If the owner takes an image do
 
 | Where | What it is | Loaded from |
 | --- | --- | --- |
+| Boreta's credit | Portrait from his About page, cropped square; the photographer is not recorded | `i0.wp.com` (boreta.net) |
 | "In conversation" videos | YouTube thumbnails | `i.ytimg.com` |
 | "In conversation", MUSIC x | Still from the podcast video, the episode page's share image | `substackcdn.com` |
 | "In conversation", The Modern Gala | Portrait of LATASHÁ, the article's share image; the photographer is not recorded | `static1.squarespace.com` (Decential) |

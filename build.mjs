@@ -64,7 +64,7 @@ function renderCard(c, photo) {
     ? `<div class="credit-backed"><p class="label">C.Y.’s part</p><p>${esc(c.backed)}${c.source ? ` <a href="${esc(c.source)}" rel="noopener" target="_blank">Source</a>` : ''}</p></div>`
     : '';
   return `<div class="credit-card${photo ? '' : ' no-image'}">
-            ${photo ? `<div class="credit-photo"><img src="${esc(photo)}" alt="${esc(c.imageAlt ?? c.name)}" loading="lazy" decoding="async" width="480" height="480"></div>` : ''}
+            ${photo ? `<div class="credit-photo"><img src="${esc(photo)}" alt="${esc(c.imageAlt ?? c.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="480"></div>` : ''}
             <div class="credit-body">
               ${meta ? `<p class="credit-meta label">${esc(meta)}</p>` : ''}
               <p class="credit-bio">${esc(c.bio)}</p>
@@ -77,7 +77,7 @@ function renderCard(c, photo) {
 
 // The credits that roll large: role on one side of the centre axis, name on the other.
 async function renderCredit(c) {
-  const photo = await media(c.image);
+  const photo = await media(c.image) ?? c.imageUrl;
   return `
       <li class="credit reveal" id="${esc(c.slug)}">
         <details>
@@ -93,7 +93,7 @@ async function renderCredit(c) {
 // A compact row that opens the same card. Under the name, a credit shows its role and work;
 // a project (anything with a url) shows its domain.
 async function renderEntry(c) {
-  const photo = await media(c.image);
+  const photo = await media(c.image) ?? c.imageUrl;
   const sub = c.url
     ? `<span class="entry-domain">${esc(host(c.url))}</span>`
     : `<span class="entry-role">${esc(c.role)}</span>${c.work ? `<span class="work">${esc(c.work)}</span>` : ''}`;

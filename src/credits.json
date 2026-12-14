@@ -383,7 +383,9 @@
       "links": {
         "Website": "https://boreta.net/about/",
         "Bandcamp": "https://boreta.bandcamp.com/"
-      }
+      },
+      "imageUrl": "https://i0.wp.com/boreta.net/wp-content/uploads/2023/06/230307-Boreta-0378-ScreenRes-1-2048x1366-1.jpg?crop=575px,200px,1000px,1000px&resize=480,480&ssl=1",
+      "imageAlt": "Boreta in a dark turtleneck, half in shadow, against a green and blue background"
     }
   ],
   "moreCreditsLabel": "Also starring",
