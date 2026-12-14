@@ -650,6 +650,7 @@
       "url": "https://musicx.substack.com/p/on-the-difficult-conversations-around",
       "youtube": null,
       "linkText": "Listen",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!Tm9Q!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F226528956%2F99557182-5006-4b42-839f-9e6a27e4038d%2Ftranscoded-139290.png",
       "description": "On the MUSIC x podcast, C.Y. and William Morgan of Restless Egg compare two ways to fund culture: giving the money away, and investing it."
     },
     {
@@ -657,6 +658,8 @@
       "url": "https://www.decential.io/articles/the-modern-gala-how-latasha-and-cy-lee-are-meming-patronage-into-existence",
       "youtube": null,
       "linkText": "Read",
+      "imageUrl": "https://static1.squarespace.com/static/625d6a69c3ee27183378cba8/625d6e41fc379b2c562e4af4/67912b52e14fcb2c6b6af3ba/1737827013305/Latasha3.jpg?format=1000w",
+      "imagePosition": "50% 25%",
       "description": "Decential on how C.Y. and LATASHÁ are trying to make patronage a thing people want to be seen doing."
     }
   ]

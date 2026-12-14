@@ -53,3 +53,13 @@ The players in each credit are embedded from Spotify, Bandcamp, and YouTube and 
 ## Never commit
 
 Ripped songs or videos, press, stock, or Getty photos, photos or likenesses of real people, other NFT collections' art, screenshots of commercial software, the source files of paid asset packs, voice models with noncommercial terms, and personal data.
+
+## 5. Not ours: loaded from their owners' sites
+
+Nothing is copied here or into the deployed site. If the owner takes an image down, its card shows the link text on a dark background.
+
+| Where | What it is | Loaded from |
+| --- | --- | --- |
+| "In conversation" videos | YouTube thumbnails | `i.ytimg.com` |
+| "In conversation", MUSIC x | Still from the podcast video, the episode page's share image | `substackcdn.com` |
+| "In conversation", The Modern Gala | Portrait of LATASHÁ, the article's share image; the photographer is not recorded | `static1.squarespace.com` (Decential) |

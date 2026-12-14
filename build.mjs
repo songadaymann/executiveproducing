@@ -146,12 +146,13 @@ const projectGroups = (await Promise.all(data.projects.map(async ({ group, items
         </div>`))).join('');
 
 const reels = (await Promise.all(data.interviews.map(async (r) => {
-  const photo = await media(r.image);
+  // Like the YouTube posters, a cover can load from the page it belongs to instead of private-assets/.
+  const photo = await media(r.image) ?? r.imageUrl;
   return `
       <figure class="reel reveal">
         ${r.youtube
           ? `<div class="embed" data-type="youtube" data-id="${esc(r.youtube)}" data-title="${esc(r.title)}"></div>`
-          : `<a class="reel-link${photo ? ' has-image' : ''}" href="${esc(r.url)}" rel="noopener" target="_blank">${photo ? `<img src="${esc(photo)}" alt="" loading="lazy" decoding="async">` : ''}<span class="reel-read">${esc(r.linkText ?? 'Read')} ↗</span><span class="label">${esc(host(r.url))}</span></a>`}
+          : `<a class="reel-link${photo ? ' has-image' : ''}" href="${esc(r.url)}" rel="noopener" target="_blank">${photo ? `<img src="${esc(photo)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"${r.imagePosition ? ` style="object-position: ${esc(r.imagePosition)}"` : ''}>` : ''}<span class="reel-read">${esc(r.linkText ?? 'Read')} ↗</span><span class="label">${esc(host(r.url))}</span></a>`}
         <figcaption>
           <h3><a href="${esc(r.url)}" rel="noopener" target="_blank">${esc(r.title)}</a></h3>
           <p>${esc(r.description)}</p>
