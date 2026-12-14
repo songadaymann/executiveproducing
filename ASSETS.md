@@ -33,20 +33,16 @@ These live in the ignored `private-assets/` folder. They were downloaded on Octo
 | `private-assets/artists/ahmed-sirour.webp` | A.S. I Am, Part Two (Set 1) cover (Bandcamp), cropped to 480px | https://f4.bcbits.com/img/a3034282342_10.jpg | The artist's or their label's own image |
 | `private-assets/artists/amerge.webp` | Amerge logo (its Fractured Atlas page), cropped to 480px | https://fa-fundraising-production.cf.fracturedatlas.org/xa9dx9lt18ed5zy11towgko1apxc?response-content-type=image/png&response-content-disposition=inline;%20filename=%22731524990-Amerge%20Logo.png%22; | The artist's or their label's own image |
 | `private-assets/artists/bboy-wicket.webp` | Bboy Wicket's bio photo (YBCA), cropped to 480px | https://ybca.org/wp-content/uploads/2025/05/wicket-bio-web.jpg | The artist's or their label's own image |
-| `private-assets/artists/black-dave.webp` | Black Dave MK2's 2025 album cover (Spotify), cropped to 480px | https://i.scdn.co/image/ab67616d0000b273bdc3ee62f97770bf78b36856 | The artist's or their label's own image |
 | `private-assets/artists/duo-do.webp` | Dúo Dø's Spotify artist image, cropped to 480px | https://i.scdn.co/image/ab6761610000e5ebd184b8a2b5c694a2572da1e4 | The artist's or their label's own image |
 | `private-assets/artists/fridays-at-the-park.webp` | Fridays at The Park Season 1 cover (Spotify), cropped to 480px | https://i.scdn.co/image/ab67616d0000b273e2c50514ace01fd23a062a78 | The artist's or their label's own image |
-| `private-assets/artists/forrest-mortifee.jpg` | The Ascension Service on stage, cropped to 480px | Supplied by Jade, December 14, 2026 | A photo of real people; the photographer is not recorded |
 | `private-assets/artists/house-of-paper.webp` | House of Paper's graphic on the Allied Arts Foundation site, cropped to 480px | https://images.squarespace-cdn.com/content/v1/672137e716176766b86cf7fd/f22a23c4-7105-4a7c-bb1b-8c27716ca1ea/HouseofPaper-AAF.png | The artist's or their label's own image |
 | `private-assets/artists/iman-europe.webp` | Iman Europe's Spotify artist image, cropped to 480px | https://i.scdn.co/image/ab6761610000e5eb0f01bf52492c37493e1d995e | The artist's or their label's own image |
 | `private-assets/artists/jonathan-mann.webp` | Studio photo of Jonathan Mann at a keyboard, cropped to a 480px square | Jonathan Mann's own copy (`aaaa small.jpg`), supplied November 11, 2026 | A photo of a real person; the photographer is not recorded |
 | `private-assets/artists/la-equis.webp` | LA EQUIS's Spotify artist image, cropped to 480px | https://i.scdn.co/image/ab6761610000e5eb72bec3eb96f45490ed06496a | The artist's or their label's own image |
-| `private-assets/artists/latasha.webp` | LATASHÁ's Spotify artist image, cropped to 480px | https://i.scdn.co/image/ab6761610000e5ebea5ac03b1636db2a6ce6764b | The artist's or their label's own image |
 | `private-assets/artists/maceagon-voyce.webp` | Guided by Voyces publication image (Substack), cropped to 480px | https://substack-post-media.s3.amazonaws.com/public/images/8b4ba382-00d3-4936-9d42-3fd29c6fab32_2012x2012.jpeg | The artist's or their label's own image |
 | `private-assets/artists/rae-isla.webp` | Rae Isla's Spotify artist image, cropped to 480px | https://i.scdn.co/image/ab6761610000e5eb1a85d12278d5cd095666c337 | The artist's or their label's own image |
 | `private-assets/artists/sound-of-fractures.webp` | Sound of Fractures' Spotify artist image, cropped to 480px | https://i.scdn.co/image/ab6761610000e5eb5bc5bd1767967b125c58b1b2 | The artist's or their label's own image |
 | `private-assets/artists/tk-the-legend.webp` | DARKSIDE cover art (darkside.love share image), cropped to 480px | https://www.darkside.love/images/darkside-cover-og.png | The artist's or their label's own image |
-| `private-assets/artists/trevor-m-banta.jpg` | Trevor M. Banta playing bass, cropped to 480px | Supplied by Jade, December 14, 2026 | A photo of a real person; the photographer is not recorded |
 | `private-assets/artists/vivid-fever-dreams.webp` | Vivid Fever Dreams' Spotify artist image, cropped to 480px | https://i.scdn.co/image/ab6761610000e5eb0b3528debd9a76b0201d17d5 | The artist's or their label's own image |
 | `private-assets/artists/yuri-beats.webp` | Future Movements for Earth People cover (Spotify), cropped to 480px | https://i.scdn.co/image/ab67616d0000b27377ec7ab74f8c036f96b55632 | The artist's or their label's own image |
 
@@ -63,6 +59,7 @@ Nothing is copied here or into the deployed site. If the owner takes an image do
 | Where | What it is | Loaded from |
 | --- | --- | --- |
 | Boreta's credit | Portrait from his About page, cropped square; the photographer is not recorded | `i0.wp.com` (boreta.net) |
+| LATASHÁ's and Black Dave's credits | Portraits from their Prospect pages, cropped square; the photographers are not recorded | `i0.wp.com` (Prospect's file storage) |
 | "In conversation" videos | YouTube thumbnails | `i.ytimg.com` |
 | "In conversation", MUSIC x | Still from the podcast video, the episode page's share image | `substackcdn.com` |
 | "In conversation", The Modern Gala | Portrait of LATASHÁ, the article's share image; the photographer is not recorded | `static1.squarespace.com` (Decential) |

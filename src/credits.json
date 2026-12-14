@@ -278,8 +278,8 @@
         "id": "album=3825695683",
         "title": "OUT HERE, by LATASHÁ"
       },
-      "image": "artists/latasha.webp",
-      "imageAlt": "LATASHÁ’s artist image: a silver figure crouching"
+      "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/9a4860c7-e05b-48db-80c4-0d1d262ec81e?crop=440px,0px,1600px,1600px&resize=480,480&ssl=1",
+      "imageAlt": "LATASHÁ looking at the camera, with silver nails and rings framing her face"
     },
     {
       "slug": "sound-of-fractures",
@@ -488,8 +488,7 @@
         "Instagram": "https://www.instagram.com/errorgardener/"
       },
       "embed": null,
-      "image": "artists/trevor-m-banta.jpg",
-      "imageAlt": "Trevor M. Banta playing a bass guitar in a studio, in black and white"
+      "image": null
     },
     {
       "slug": "fridays-at-the-park",
@@ -606,8 +605,8 @@
         "id": "album/4iCmwoPnfsf4kNyiguAIoc",
         "title": "Black Dave MK2’s 2025 album"
       },
-      "image": "artists/black-dave.webp",
-      "imageAlt": "Album cover: a figure standing before a giant robot in blue light"
+      "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/388f2c8a-06f6-426a-883a-cd698b86287b?crop=150px,40px,300px,300px&resize=480,480&ssl=1",
+      "imageAlt": "Black Dave on an outdoor staircase at night"
     },
     {
       "slug": "matt-monday",
@@ -641,8 +640,7 @@
         "Instagram": "https://www.instagram.com/forrestmortifee/"
       },
       "embed": null,
-      "image": "artists/forrest-mortifee.jpg",
-      "imageAlt": "A speaker at a podium beside a big screen reading “Welcome to The Ascension Service”"
+      "image": null
     }
   ],
   "interviews": [
