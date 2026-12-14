@@ -129,11 +129,12 @@
           "name": "Turntable",
           "url": "https://turntable.fyi",
           "discipline": "Music app",
-          "bio": "Turntable describes itself as a music organization tool and social curation space. For now there’s a waitlist.",
+          "bio": "Turntable describes itself as a music organization tool and social curation space. Amaya Lim, a San Francisco musician, developer, and music writer, is building it. For now there’s a waitlist.",
           "backed": null,
           "source": null,
           "links": {
-            "Website": "https://turntable.fyi"
+            "Website": "https://turntable.fyi",
+            "Prospect": "https://www.prospect.art/artists/amaya-lim"
           }
         },
         {
@@ -239,7 +240,8 @@
             "Website": "https://ahmedsirour.com",
             "Part One": "https://ahmedsirour.com/album/3747030/a-s-i-am-the-audio-biography-of-ahmed-sirour-part-one",
             "Instagram": "https://www.instagram.com/ahmedsirour/",
-            "Bandcamp": "https://ahmedsirour.bandcamp.com"
+            "Bandcamp": "https://ahmedsirour.bandcamp.com",
+            "Prospect": "https://www.prospect.art/artists/ahmed-sirour"
           },
           "embed": {
             "type": "bandcamp",
@@ -268,7 +270,8 @@
         "Instagram": "https://www.instagram.com/callmelatasha",
         "Bandcamp": "https://callmelatasha.bandcamp.com/",
         "Spotify": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi",
-        "In Process": "https://inprocess.world"
+        "In Process": "https://inprocess.world",
+        "Prospect": "https://www.prospect.art/artists/latasha"
       },
       "embed": {
         "type": "bandcamp",
@@ -359,7 +362,8 @@
         "Website": "https://raeisla.com/",
         "Instagram": "https://www.instagram.com/raeisla/",
         "Bandcamp": "https://raeisla.bandcamp.com/",
-        "Spotify": "https://open.spotify.com/artist/7dfrA1fYW7chYdftUxLnk5"
+        "Spotify": "https://open.spotify.com/artist/7dfrA1fYW7chYdftUxLnk5",
+        "Prospect": "https://www.prospect.art/artists/rae-isla"
       },
       "embed": {
         "type": "bandcamp",
@@ -565,7 +569,8 @@
         "Website": "https://vividfeverdreams.xyz",
         "Instagram": "https://www.instagram.com/vividfeverdreams/",
         "Spotify": "https://open.spotify.com/artist/3dHXdkbMefKGG2ydXFMCHW",
-        "YouTube": "https://www.youtube.com/@vividfeverdreams"
+        "YouTube": "https://www.youtube.com/@vividfeverdreams",
+        "Prospect": "https://www.prospect.art/artists/vivid-fever-dreams"
       },
       "embed": {
         "type": "spotify",
@@ -588,7 +593,8 @@
       "links": {
         "Website": "https://blackdave.xyz/",
         "Instagram": "https://www.instagram.com/blackdave.xyz/",
-        "Bandcamp": "https://blackdavemk2.bandcamp.com/album/that-time-i-found-an-abandoned-mech-and-it-turned-out-to-be-a-gundam-and-i-became-the-greatest-pilot-in-the-universe"
+        "Bandcamp": "https://blackdavemk2.bandcamp.com/album/that-time-i-found-an-abandoned-mech-and-it-turned-out-to-be-a-gundam-and-i-became-the-greatest-pilot-in-the-universe",
+        "Prospect": "https://www.prospect.art/artists/black-dave"
       },
       "embed": {
         "type": "spotify",
@@ -604,14 +610,15 @@
       "role": "Featuring",
       "work": "Project Phäros",
       "discipline": "Artist, producer, creative director",
-      "base": "Charleston, SC",
-      "bio": "Matt Monday is a Charleston hip-hop artist, producer, and creative director. He founded Project Phäros, an anime-inspired art collection and story world illustrated by PSSYPPL, with Black Dave as co-creative director. Its characters descend from a tribe that wields black light, and the art draws on hip-hop, streetwear, sneakers, and gaming.",
+      "base": "Charlotte, NC",
+      "bio": "Matt Monday is a hip-hop artist, producer, and creative director who builds worlds out of music, anime, and live events. He founded Project Phäros, an anime-inspired art collection and story world illustrated by PSSYPPL, with Black Dave as co-creative director. Its characters descend from a tribe that wields black light, and the art draws on hip-hop, streetwear, sneakers, and gaming.",
       "backed": null,
       "source": null,
       "links": {
         "X": "https://x.com/MuseByMonday",
         "Project Phäros": "https://x.com/projpharos",
-        "Interview": "https://og.rarible.com/blog/project-pharos/"
+        "Interview": "https://og.rarible.com/blog/project-pharos/",
+        "Prospect": "https://www.prospect.art/artists/matt-monday"
       }
     },
     {
