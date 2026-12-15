@@ -136,13 +136,14 @@ const pathways = approach.pathways.map(({ title, invitation, steps }) => `
           <ol class="pathway-steps" role="list" style="--n:${steps.length}">${steps.map((step, i) => `<li style="--i:${i}">${esc(step)}</li>`).join('')}</ol>
         </div>`).join('');
 
-const sections = [['approach', 'Approach'], ['projects', 'Projects'], ['credits', 'Artists'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
+const sections = [['approach', 'Approach'], ['projects', 'Portfolio'], ['credits', 'Artists'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
 const navLinks = sections.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join('');
 
-// The first group fills the Projects section. Each later group (Documentaries) follows the artists, under a small subhead.
+// The first group fills the Portfolio section, under its own small subhead. Each later group (Documentaries) follows the artists, under a small subhead.
 const [firstGroup, ...laterGroups] = data.projects;
 const projectGroups = `
         <div class="entry-group reveal">
+          <h3 class="label slate">${esc(firstGroup.group)}</h3>
           ${await renderColumns(firstGroup.items)}
         </div>`;
 const laterProjectGroups = (await Promise.all(laterGroups.map(async ({ group, items }) => `
@@ -240,7 +241,7 @@ const html = `<!doctype html>
 
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="section-head reveal">
-        <h2 id="projects-title">Projects</h2>
+        <h2 id="projects-title">Portfolio</h2>
       </div>
       <div class="project-directory">${projectGroups}
       </div>
