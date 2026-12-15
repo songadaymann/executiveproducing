@@ -84,8 +84,8 @@ Jade supplied these on December 15, 2026. They are logos and product shots, with
 | --- | --- |
 | `src/photos/music-nerd.jpg` | Music Nerd logo |
 | `src/photos/sleevenote.jpg` | A Sleevenote player held in a hand |
-| `src/photos/subvert.jpg` | Subvert logo |
+| `src/photos/subvert.jpg` | Subvert logo, cropped square from the share image on subvert.fm |
 | `src/photos/turntable.jpg` | Turntable logo |
 | `src/photos/in-process.jpg` | In Process logo |
-| `src/photos/prospect.jpg` | Prospect logo |
+| `src/photos/prospect.jpg` | Prospect's "P." mark, redrawn at full size in Georgia, the typeface its own site icon uses |
 | `src/photos/gryt-run-club.jpg` | GRYT Club bear logo, from Jade's SVG |
