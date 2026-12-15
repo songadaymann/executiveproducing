@@ -605,23 +605,6 @@ h1 {
 .facts dt { padding-top: 4px; }
 .facts dd { margin: 0; }
 
-.quote {
-  max-width: 960px;
-  margin: clamp(64px, 10vw, 128px) auto 0;
-  text-align: center;
-}
-.quote blockquote {
-  margin: 0;
-  font-family: var(--serif);
-  font-size: clamp(36px, 6vw, 72px);
-  line-height: 1.04;
-  letter-spacing: -0.01em;
-  text-wrap: balance;
-}
-.quote blockquote::before { content: "\201C"; color: var(--accent); }
-.quote blockquote::after { content: "\201D"; color: var(--accent); }
-.quote figcaption { margin-top: 22px; }
-
 /* ---------- Interviews ---------- */
 
 .reels {

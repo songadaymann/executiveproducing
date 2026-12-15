@@ -234,7 +234,6 @@ const html = `<!doctype html>
 
     <section class="section" id="credits" aria-labelledby="credits-title">
       <div class="section-head reveal">
-        <p class="label slate">Starring</p>
         <h2 id="credits-title">Patronage Artists</h2>
         <p>${esc(data.creditsIntro)}</p>
         <p class="featured-credits">C.Y. works with ${featuredCredits}, and 20+ more.</p>
@@ -242,7 +241,6 @@ const html = `<!doctype html>
       <ol class="credits">${credits}
       </ol>
       <div class="entry-group more-credits reveal">
-        <h3 class="label slate">${esc(data.moreCreditsLabel)}</h3>
         ${moreCredits}
       </div>
     </section>
@@ -267,10 +265,6 @@ const html = `<!doctype html>
           ${facts}
         </dl>
       </div>
-      <figure class="quote reveal">
-        <blockquote>${esc(cy.quote.text)}</blockquote>
-        <figcaption class="label">${esc(cy.quote.cite)}</figcaption>
-      </figure>
     </section>
 
     <section class="section" id="interviews" aria-labelledby="interviews-title">
@@ -283,7 +277,6 @@ const html = `<!doctype html>
   </main>
 
   <footer class="end" id="contact">
-    <p class="label slate">That’s a wrap</p>
     <h2>Say hello</h2>
     ${linkList(cy.links)}
     <p class="colophon">Site by <a href="https://jonathanmann.net" rel="noopener" target="_blank">Jonathan Mann</a>, one of the credits. <a href="https://github.com/songadaymann/executiveproducing" rel="noopener" target="_blank">Source</a></p>
