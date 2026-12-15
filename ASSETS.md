@@ -75,3 +75,17 @@ Jonathan Mann approved keeping these in the repo on December 14, 2026, as relaye
 | `src/photos/forrest-mortifee.jpg` | The Ascension Service on stage |
 | `src/photos/matt-monday.jpg` | Matt Monday in a studio |
 | `src/photos/trevor-m-banta.jpg` | Trevor M. Banta playing bass |
+
+### Project logos
+
+Jade supplied these on December 15, 2026. They are logos and product shots, with no one recognizable in them, so they fall outside the rule against photos of real people. All rights stay with each project; the CC BY and MIT licenses don't cover them.
+
+| Path | What it is |
+| --- | --- |
+| `src/photos/music-nerd.jpg` | Music Nerd logo |
+| `src/photos/sleevenote.jpg` | A Sleevenote player held in a hand |
+| `src/photos/subvert.jpg` | Subvert logo |
+| `src/photos/turntable.jpg` | Turntable logo |
+| `src/photos/in-process.jpg` | In Process logo |
+| `src/photos/prospect.jpg` | Prospect logo |
+| `src/photos/gryt-run-club.jpg` | GRYT Club bear logo, from Jade's SVG |
