@@ -143,12 +143,12 @@ const navLinks = sections.map(([id, label]) => `<li><a href="#${id}">${label}</a
 const [firstGroup, ...laterGroups] = data.projects;
 const projectGroups = `
         <div class="entry-group reveal">
-          <h3 class="label slate">${esc(firstGroup.group)}</h3>
+          <h3 class="label slate subhead">${esc(firstGroup.group)}</h3>
           ${await renderColumns(firstGroup.items)}
         </div>`;
 const laterProjectGroups = (await Promise.all(laterGroups.map(async ({ group, items }) => `
       <div class="entry-group more-credits reveal" id="${esc(group.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}">
-        <h3 class="label slate">${esc(group)}</h3>
+        <h3 class="label slate subhead">${esc(group)}</h3>
         ${await renderColumns(items)}
       </div>`))).join('');
 
@@ -249,7 +249,7 @@ const html = `<!doctype html>
 
     <section class="section" id="credits" aria-labelledby="credits-title">
       <div class="section-head reveal">
-        <h2 id="credits-title">Artists</h2>
+        <h3 class="label slate subhead" id="credits-title">Artists</h3>
         <p>${esc(data.creditsIntro)}</p>
         <p class="featured-credits">C.Y. works with ${featuredCredits}, and 20+ more.</p>
       </div>

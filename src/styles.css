@@ -533,6 +533,13 @@ h1 {
 .entry-group + .entry-group { margin-top: clamp(40px, 6vw, 68px); }
 .more-credits { margin-top: clamp(48px, 7vw, 84px); }
 .entry-group h3 { margin: 0 0 clamp(18px, 2.4vw, 26px); }
+/* The small headings inside Portfolio (Projects, Artists, Documentaries): bigger and gold so they stand out. */
+.subhead { font-size: 16px; color: var(--accent); }
+.subhead::before, .subhead::after { width: clamp(28px, 6vw, 64px); background: var(--accent); opacity: 0.5; }
+/* Artists follows Projects as part of Portfolio, so it starts closer and without the dividing line. */
+#credits { padding-top: clamp(48px, 7vw, 84px); }
+#credits::before { display: none; }
+#credits .section-head .subhead { margin-bottom: 4px; }
 
 /* Two lists, one either side of the centre axis the credits roll on. */
 .entry-cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--axis-gap); align-items: start; }
