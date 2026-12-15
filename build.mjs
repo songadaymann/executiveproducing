@@ -287,7 +287,7 @@ const html = `<!doctype html>
   <footer class="end" id="contact">
     <h2>Say hello</h2>
     ${linkList(cy.links)}
-    <p class="colophon">Site by <a href="https://jonathanmann.net" rel="noopener" target="_blank">Jonathan Mann</a> &amp; <a href="https://www.linkedin.com/in/jade-g/" rel="noopener" target="_blank">Jade Sophie-Claire</a></p>
+    <p class="colophon">Site by <a href="https://jonathanmann.net" rel="noopener" target="_blank">Jonathan Mann</a> &amp; <a href="https://www.linkedin.com/in/jade-g/" rel="noopener" target="_blank">Jade Sophie-Claire</a>. <a href="https://github.com/songadaymann/executiveproducing" rel="noopener" target="_blank">Source</a></p>
   </footer>
 
   <script src="/app.js" type="module"></script>
