@@ -136,14 +136,20 @@ const pathways = approach.pathways.map(({ title, invitation, steps }) => `
           <ol class="pathway-steps" role="list" style="--n:${steps.length}">${steps.map((step, i) => `<li style="--i:${i}">${esc(step)}</li>`).join('')}</ol>
         </div>`).join('');
 
-const sections = [['approach', 'Approach'], ['credits', 'Artists'], ['projects', 'Projects'], ['about', 'About'], ['interviews', 'Interviews'], ['contact', 'Contact']];
+const sections = [['approach', 'Approach'], ['projects', 'Projects'], ['credits', 'Artists'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
 const navLinks = sections.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join('');
 
-const projectGroups = (await Promise.all(data.projects.map(async ({ group, items }) => `
+// The first group fills the Projects section. Each later group (Documentaries) follows the artists, under a small subhead.
+const [firstGroup, ...laterGroups] = data.projects;
+const projectGroups = `
         <div class="entry-group reveal">
-          <h3 class="label slate">${esc(group)}</h3>
-          ${await renderColumns(items)}
-        </div>`))).join('');
+          ${await renderColumns(firstGroup.items)}
+        </div>`;
+const laterProjectGroups = (await Promise.all(laterGroups.map(async ({ group, items }) => `
+      <div class="entry-group more-credits reveal" id="${esc(group.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}">
+        <h3 class="label slate">${esc(group)}</h3>
+        ${await renderColumns(items)}
+      </div>`))).join('');
 
 const reels = (await Promise.all(data.interviews.map(async (r) => {
   // Like the YouTube posters, a cover can load from the page it belongs to instead of private-assets/.
@@ -232,9 +238,17 @@ const html = `<!doctype html>
       </div>
     </section>
 
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head reveal">
+        <h2 id="projects-title">Projects</h2>
+      </div>
+      <div class="project-directory">${projectGroups}
+      </div>
+    </section>
+
     <section class="section" id="credits" aria-labelledby="credits-title">
       <div class="section-head reveal">
-        <h2 id="credits-title">Patronage Artists</h2>
+        <h2 id="credits-title">Artists</h2>
         <p>${esc(data.creditsIntro)}</p>
         <p class="featured-credits">C.Y. works with ${featuredCredits}, and 20+ more.</p>
       </div>
@@ -242,16 +256,9 @@ const html = `<!doctype html>
       </ol>
       <div class="entry-group more-credits reveal">
         ${moreCredits}
-      </div>
+      </div>${laterProjectGroups}
     </section>
 
-    <section class="section" id="projects" aria-labelledby="projects-title">
-      <div class="section-head reveal">
-        <h2 id="projects-title">Projects &amp; Documentaries</h2>
-      </div>
-      <div class="project-directory">${projectGroups}
-      </div>
-    </section>
 
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="section-head reveal">

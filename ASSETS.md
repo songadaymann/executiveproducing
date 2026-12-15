@@ -60,6 +60,8 @@ Nothing is copied here or into the deployed site. If the owner takes an image do
 | --- | --- | --- |
 | Boreta's credit | Portrait from his About page, cropped square; the photographer is not recorded | `i0.wp.com` (boreta.net) |
 | LATASHÁ's and Black Dave's credits | Portraits from their Prospect pages, cropped square; the photographers are not recorded | `i0.wp.com` (Prospect's file storage) |
+| TRACE, in Documentaries | Photo of TRACE singing, from her Prospect page, cropped square; the photographer is not recorded | `i0.wp.com` (Prospect's file storage) |
+| Jamee Cornelia's credit | Beaker Boi artwork from its Prospect project page, cropped square | `i0.wp.com` (Prospect's file storage) |
 | New Wave, in Projects | Cover of the film's score album (If This Then Records) | `is1-ssl.mzstatic.com` (Apple Music) |
 | "In conversation" videos | YouTube thumbnails | `i.ytimg.com` |
 | "In conversation", The Modern Gala | Portrait of LATASHÁ, the article's share image; the photographer is not recorded | `static1.squarespace.com` (Decential) |

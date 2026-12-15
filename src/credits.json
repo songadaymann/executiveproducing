@@ -248,6 +248,19 @@
           },
           "image": "artists/ahmed-sirour.webp",
           "imageAlt": "Cover of A.S. I Am, Part Two: a collage of photos of Ahmed inside a silhouette"
+        },
+        {
+          "slug": "trace",
+          "name": "TRACE: I Need To Talk To You",
+          "url": "https://www.prospect.art/artists/trace/i-need-to-talk-to-you",
+          "discipline": "Feature documentary, in development",
+          "base": "Los Angeles",
+          "bio": "Trace Le is a Vietnamese American musician, writer, and director. Releasing music as TRACE, she has passed 84 million streams, with songs on The Morning Show, XO Kitty, and We Were Liars, and she wrote original music for New Wave. I Need To Talk To You, her first feature documentary, is a portrait of her mother, Carol Kim, a Vietnamese singer whose career spans 60 years. It mixes interviews, archival footage, live performance, and staged scenes, and follows a mother and daughter chasing the American Dream while learning to run toward each other.",
+          "links": {
+            "Prospect": "https://www.prospect.art/artists/trace"
+          },
+          "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/8d0f9400-d2e5-4ca5-a173-9946ba5c61eb?crop=0px,40px,674px,674px&resize=480,480&ssl=1",
+          "imageAlt": "TRACE singing into a microphone, in black and white"
         }
       ]
     }
@@ -642,6 +655,20 @@
       "embed": null,
       "imageUrl": "/photos/forrest-mortifee.jpg",
       "imageAlt": "A speaker at a podium beside a big screen reading “Welcome to The Ascension Service”"
+    },
+    {
+      "slug": "jamee-cornelia",
+      "name": "Jamee Cornelia",
+      "role": "Executive Producer",
+      "work": "Beaker Boi",
+      "discipline": "Musician, filmmaker, lab rat",
+      "base": "Los Angeles, by way of Atlanta",
+      "bio": "Jamee Cornelia is a multidisciplinary artist and the founder of Science Fair Co. Her work runs from installations and “dopamine decor” to music and film, and she keeps finding new ideas to test while researching the history of art and experience. Her latest project, Beaker Boi, is Science Fair’s first art toy: a reminder to stay curious, experiment freely, and use art to express yourself. She’s taking it to conventions, vendor markets, pop-ups, and collaborations.",
+      "links": {
+        "Prospect": "https://www.prospect.art/artists/jamee-cornelia/beaker-boi"
+      },
+      "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/2238a63a-ee8b-4489-95b1-536593431e21?crop=20px,70px,790px,790px&resize=480,480&ssl=1",
+      "imageAlt": "Beaker Boi, a yellow cartoon beaker with arms and legs, flexing in front of a cloud on a blue background"
     }
   ],
   "interviews": [
