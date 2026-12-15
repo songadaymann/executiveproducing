@@ -75,14 +75,14 @@ function renderCard(c, photo) {
           </div>`;
 }
 
-// The credits that roll large: role on one side of the centre axis, name on the other.
+// The credits that roll large: project on one side of the centre axis, name on the other.
 async function renderCredit(c) {
   const photo = await media(c.image) ?? c.imageUrl;
   return `
       <li class="credit reveal" id="${esc(c.slug)}">
         <details>
           <summary${photo ? ` data-peek="${esc(photo)}"` : ''}>
-            <span class="credit-role">${esc(c.role)}${c.work ? `<span class="work">${esc(c.work)}</span>` : ''}</span>
+            <span class="credit-role">${c.work ? `<span class="work">${esc(c.work)}</span>` : ''}</span>
             <span class="credit-name">${esc(c.name)}</span>
           </summary>
           ${renderCard(c, photo)}
@@ -90,13 +90,13 @@ async function renderCredit(c) {
       </li>`;
 }
 
-// A compact row that opens the same card. Under the name, a credit shows its role and work;
+// A compact row that opens the same card. Under the name, a credit shows its project;
 // a project (anything with a url) shows its domain.
 async function renderEntry(c) {
   const photo = await media(c.image) ?? c.imageUrl;
   const sub = c.url
     ? `<span class="entry-domain">${esc(host(c.url))}</span>`
-    : `<span class="entry-role">${esc(c.role)}</span>${c.work ? `<span class="work">${esc(c.work)}</span>` : ''}`;
+    : (c.work ? `<span class="work">${esc(c.work)}</span>` : '');
   return `
             <li class="entry" id="${esc(c.slug)}">
               <details>
@@ -136,10 +136,10 @@ const pathways = approach.pathways.map(({ title, invitation, steps }) => `
           <ol class="pathway-steps" role="list" style="--n:${steps.length}">${steps.map((step, i) => `<li style="--i:${i}">${esc(step)}</li>`).join('')}</ol>
         </div>`).join('');
 
-const sections = [['approach', 'Approach'], ['projects', 'Portfolio'], ['credits', 'Artists'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
+const sections = [['approach', 'Approach'], ['projects', 'Patronage Portfolio'], ['credits', 'Artists'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
 const navLinks = sections.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join('');
 
-// The first group fills the Portfolio section, under its own small subhead. Each later group (Documentaries) follows the artists, under a small subhead.
+// The first group fills the Patronage Portfolio section, under its own small subhead. Each later group (Documentaries) follows the artists, under a small subhead.
 const [firstGroup, ...laterGroups] = data.projects;
 const projectGroups = `
         <div class="entry-group reveal">
@@ -241,7 +241,7 @@ const html = `<!doctype html>
 
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="section-head reveal">
-        <h2 id="projects-title">Portfolio</h2>
+        <h2 id="projects-title">Patronage Portfolio</h2>
       </div>
       <div class="project-directory">${projectGroups}
       </div>
