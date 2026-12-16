@@ -214,7 +214,6 @@ const html = `<!doctype html>
 
   <header class="titles" id="top">
     <div class="titles-main">
-      <p class="label slate">Executive Producer</p>
       <h1>${esc(cy.name)}</h1>
       <div class="byline">
         ${portrait ? `<figure class="portrait"><img src="${esc(portrait)}" alt="${esc(cy.imageAlt)}" width="200" height="200"></figure>` : ''}
