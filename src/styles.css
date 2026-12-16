@@ -248,7 +248,7 @@ h1 {
 
 .section {
   position: relative;
-  padding: clamp(80px, 12vw, 150px) var(--gutter);
+  padding: clamp(56px, 8vw, 96px) var(--gutter);
 }
 /* A hairline between sections that fades out before it reaches the edges. */
 .section::before, .end::after {
@@ -258,7 +258,8 @@ h1 {
   height: 1px;
   background: linear-gradient(90deg, transparent, var(--faint) 20%, var(--faint) 80%, transparent);
 }
-#about { background: var(--bg-tint); }
+/* Sections alternate between the plain and the tinted background, so each break reads the same way down the page. */
+#approach, #about, .end { background: var(--bg-tint); }
 
 .section-head {
   max-width: 1100px;
@@ -504,9 +505,6 @@ h1 {
 /* Artists follows Projects as part of Portfolio, so it starts closer and without the dividing line. */
 #projects { padding-bottom: 0; }
 #credits { padding-top: clamp(40px, 6vw, 68px); }
-/* Philosophy follows the opening titles closely. */
-#approach { padding-top: clamp(48px, 7vw, 84px); padding-bottom: 0; }
-#projects { padding-top: clamp(48px, 7vw, 84px); }
 #credits::before { display: none; }
 #credits .section-head .subhead { margin-bottom: 4px; }
 
