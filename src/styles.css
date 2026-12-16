@@ -308,10 +308,6 @@ h1 {
 
 .pathway {
   padding: clamp(22px, 4vw, 36px);
-  background: linear-gradient(180deg, var(--bg-raised), rgba(22, 20, 15, 0.35));
-  border: 1px solid var(--hair);
-  border-top-color: var(--faint);
-  border-radius: 10px;
 }
 .pathway h3 { margin: 0; font: 400 clamp(32px, 4vw, 42px)/1.05 var(--serif); }
 .pathway p { margin: 8px 0 24px; color: var(--muted); }
