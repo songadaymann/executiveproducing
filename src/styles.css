@@ -154,7 +154,6 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 2px soli
   position: relative;
   isolation: isolate;
   overflow: clip;
-  min-height: 100svh;
   display: grid;
   grid-template-rows: 1fr;
   padding: calc(var(--bar-h) + 8px) var(--gutter) clamp(28px, 5vh, 48px);
@@ -177,7 +176,7 @@ a:focus-visible, summary:focus-visible, button:focus-visible { outline: 2px soli
   display: grid;
   justify-items: center;
   gap: clamp(14px, 2.4vh, 22px);
-  padding: 36px 0 48px;
+  padding: clamp(72px, 14vh, 140px) 0 clamp(8px, 2vh, 20px);
 }
 
 h1 {
@@ -195,7 +194,6 @@ h1 {
   align-items: center;
   gap: 22px;
   max-width: 620px;
-  margin-top: clamp(10px, 2vh, 22px);
   text-align: left;
 }
 
@@ -506,6 +504,9 @@ h1 {
 /* Artists follows Projects as part of Portfolio, so it starts closer and without the dividing line. */
 #projects { padding-bottom: 0; }
 #credits { padding-top: clamp(40px, 6vw, 68px); }
+/* Philosophy follows the opening titles closely. */
+#approach { padding-top: clamp(48px, 7vw, 84px); padding-bottom: 0; }
+#projects { padding-top: clamp(48px, 7vw, 84px); }
 #credits::before { display: none; }
 #credits .section-head .subhead { margin-bottom: 4px; }
 
@@ -691,9 +692,6 @@ main.end::after { content: none; }
   .byline { display: contents; }
   .portrait { order: -1; width: 124px; height: 124px; margin-bottom: 8px; }
   .lede { max-width: 30em; text-align: center; }
-
-  /* The two links side by side. */
-
 
   .credit summary { grid-template-columns: 1fr; text-align: center; row-gap: 6px; }
   .credit-role { text-align: center; }
