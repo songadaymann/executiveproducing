@@ -128,7 +128,7 @@ const featuredCredits = data.featuredCredits.map(([slug, name]) => `<a href="#${
 
 const { approach } = data;
 const statement = approach.statement.map((line) => `<span>${esc(line)}</span>`).join('\n          ');
-const sections = [['approach', 'Philosophy'], ['projects', 'Patronage Portfolio'], ['credits', 'Artists'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
+const sections = [['approach', 'Philosophy'], ['projects', 'Patronage Portfolio'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
 const navLinks = sections.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join('');
 
 // The first group fills the Patronage Portfolio section, under its own small subhead. Each later group (Documentaries) follows the artists, under a small subhead.
