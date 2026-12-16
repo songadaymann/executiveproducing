@@ -128,14 +128,6 @@ const featuredCredits = data.featuredCredits.map(([slug, name]) => `<a href="#${
 
 const { approach } = data;
 const statement = approach.statement.map((line) => `<span>${esc(line)}</span>`).join('\n          ');
-// Each step carries its position (--i of --n) so the stylesheet can draw the steps as a staircase.
-const pathways = approach.pathways.map(({ title, invitation, steps }) => `
-        <div class="pathway">
-          <h3>${esc(title)}</h3>
-          <p>${esc(invitation)}</p>
-          <ol class="pathway-steps" role="list" style="--n:${steps.length}">${steps.map((step, i) => `<li style="--i:${i}">${esc(step)}</li>`).join('')}</ol>
-        </div>`).join('');
-
 const sections = [['approach', 'Philosophy'], ['projects', 'Patronage Portfolio'], ['credits', 'Artists'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
 const navLinks = sections.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join('');
 
@@ -233,8 +225,6 @@ const html = `<!doctype html>
       </div>
       <div class="approach reveal">
         <p class="statement">${statement}</p>
-        <div class="pathways">${pathways}
-        </div>
       </div>
     </section>
 
