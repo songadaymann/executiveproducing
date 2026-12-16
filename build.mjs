@@ -212,10 +212,6 @@ const html = `<!doctype html>
         <p class="lede">${cy.lede}</p>
       </div>
     </div>
-    <div class="titles-bottom">
-      <a class="button" href="#approach">The philosophy ↓</a>
-      <a class="button" href="#credits">The artists ↓</a>
-    </div>
   </header>
 
   <main>
