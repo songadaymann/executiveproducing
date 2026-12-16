@@ -511,7 +511,8 @@ h1 {
 .subhead { font-size: 16px; color: var(--accent); }
 .subhead::before, .subhead::after { width: clamp(28px, 6vw, 64px); background: var(--accent); opacity: 0.5; }
 /* Artists follows Projects as part of Portfolio, so it starts closer and without the dividing line. */
-#credits { padding-top: clamp(48px, 7vw, 84px); }
+#projects { padding-bottom: 0; }
+#credits { padding-top: clamp(40px, 6vw, 68px); }
 #credits::before { display: none; }
 #credits .section-head .subhead { margin-bottom: 4px; }
 
