@@ -136,7 +136,7 @@ const pathways = approach.pathways.map(({ title, invitation, steps }) => `
           <ol class="pathway-steps" role="list" style="--n:${steps.length}">${steps.map((step, i) => `<li style="--i:${i}">${esc(step)}</li>`).join('')}</ol>
         </div>`).join('');
 
-const sections = [['approach', 'Approach'], ['projects', 'Patronage Portfolio'], ['credits', 'Artists'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
+const sections = [['approach', 'Philosophy'], ['projects', 'Patronage Portfolio'], ['credits', 'Artists'], ['about', 'About'], ['interviews', 'In conversation'], ['contact', 'Contact']];
 const navLinks = sections.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join('');
 
 // The first group fills the Patronage Portfolio section, under its own small subhead. Each later group (Documentaries) follows the artists, under a small subhead.
@@ -221,7 +221,7 @@ const html = `<!doctype html>
       </div>
     </div>
     <div class="titles-bottom">
-      <a class="button" href="#approach">The approach ↓</a>
+      <a class="button" href="#approach">The philosophy ↓</a>
       <a class="button" href="#credits">The artists ↓</a>
     </div>
   </header>
