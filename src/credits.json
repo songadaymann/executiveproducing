@@ -294,13 +294,12 @@
         "In Process": "https://inprocess.world",
         "Prospect": "https://www.prospect.art/artists/latasha",
         "Instagram": "https://www.instagram.com/callmelatasha",
-        "Spotify": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi",
         "Bandcamp": "https://callmelatasha.bandcamp.com/"
       },
       "embed": {
-        "type": "bandcamp",
-        "id": "album=3825695683",
-        "title": "OUT HERE, by LATASHÁ"
+        "type": "spotify",
+        "id": "artist/2lW1SPnxy7JqGV84TcSINi",
+        "title": "LATASHÁ on Spotify"
       },
       "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/9a4860c7-e05b-48db-80c4-0d1d262ec81e?crop=440px,0px,1600px,1600px&resize=480,480&ssl=1",
       "imageAlt": "LATASHÁ looking at the camera, with silver nails and rings framing her face"
@@ -768,6 +767,8 @@
       "backed": null,
       "source": null,
       "links": {
+        "Website": "https://yuri.biz/",
+        "X": "https://x.com/bigvibessss",
         "Apple Music": "https://music.apple.com/us/artist/yuri-beats/568246988"
       },
       "embed": {
