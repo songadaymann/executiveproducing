@@ -592,12 +592,11 @@ h1 {
   position: relative;
   isolation: isolate;
   overflow: clip;
-  min-height: 40svh;
   display: grid;
   place-content: center;
   justify-items: center;
-  gap: 16px;
-  padding: 50px var(--gutter);
+  gap: 14px;
+  padding: clamp(40px, 5vw, 56px) var(--gutter) clamp(28px, 4vw, 40px);
   text-align: center;
 }
 /* The same light as the opening titles, coming up from below this time. */
