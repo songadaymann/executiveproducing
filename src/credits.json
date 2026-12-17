@@ -318,14 +318,13 @@
       "links": {
         "Website": "https://www.soundoffractures.com",
         "Instagram": "https://www.instagram.com/sofractures/",
-        "Spotify": "https://open.spotify.com/artist/4syKpCOJEOnegH5QmuGnKk",
         "Bandcamp": "https://sofractures.bandcamp.com",
         "Substack": "https://soundoffractures.substack.com"
       },
       "embed": {
-        "type": "bandcamp",
-        "id": "album=2245359439",
-        "title": "Detroit, by Sound of Fractures"
+        "type": "spotify",
+        "id": "artist/4syKpCOJEOnegH5QmuGnKk",
+        "title": "Sound of Fractures on Spotify"
       },
       "image": "artists/sound-of-fractures.webp",
       "imageAlt": "Sound of Fractures against a red background"
@@ -347,7 +346,11 @@
         "Bandcamp": "https://jonathanmann.bandcamp.com",
         "YouTube": "https://www.youtube.com/@songadaymann"
       },
-      "embed": null,
+      "embed": {
+        "type": "spotify",
+        "id": "artist/2JJuzwVeuU7RhIhw7TGbNR",
+        "title": "Jonathan Mann on Spotify"
+      },
       "image": "artists/jonathan-mann.webp",
       "imageAlt": "Jonathan Mann in a shirt, tie, and shorts, laughing as he plays a keyboard from a weight bench"
     },
@@ -389,13 +392,12 @@
         "Website": "https://raeisla.com/",
         "Prospect": "https://www.prospect.art/artists/rae-isla",
         "Instagram": "https://www.instagram.com/raeisla/",
-        "Spotify": "https://open.spotify.com/artist/7dfrA1fYW7chYdftUxLnk5",
         "Bandcamp": "https://raeisla.bandcamp.com/"
       },
       "embed": {
-        "type": "bandcamp",
-        "id": "album=1121801099",
-        "title": "New Frontier, by Rae Isla"
+        "type": "spotify",
+        "id": "artist/7dfrA1fYW7chYdftUxLnk5",
+        "title": "Rae Isla on Spotify"
       },
       "image": "artists/rae-isla.webp",
       "imageAlt": "Rae Isla in a cowboy hat against a blue wall"
@@ -410,11 +412,15 @@
       "links": {
         "Website": "https://boreta.net/about/",
         "Instagram": "https://www.instagram.com/boreta",
-        "Spotify": "https://open.spotify.com/artist/4pk4xXNYrYeJpf82VJJwLo",
         "Bandcamp": "https://boreta.bandcamp.com/"
       },
       "imageUrl": "https://i0.wp.com/boreta.net/wp-content/uploads/2023/06/230307-Boreta-0378-ScreenRes-1-2048x1366-1.jpg?crop=575px,200px,1000px,1000px&resize=480,480&ssl=1",
-      "imageAlt": "Boreta in a dark turtleneck, half in shadow, against a green and blue background"
+      "imageAlt": "Boreta in a dark turtleneck, half in shadow, against a green and blue background",
+      "embed": {
+        "type": "spotify",
+        "id": "artist/4pk4xXNYrYeJpf82VJJwLo",
+        "title": "Boreta on Spotify"
+      }
     }
   ],
   "moreCredits": [
@@ -515,7 +521,6 @@
         "Website": "https://vividfeverdreams.xyz",
         "Prospect": "https://www.prospect.art/artists/vivid-fever-dreams",
         "Instagram": "https://www.instagram.com/vividfeverdreams/",
-        "Spotify": "https://open.spotify.com/artist/3dHXdkbMefKGG2ydXFMCHW",
         "YouTube": "https://www.youtube.com/@vividfeverdreams"
       },
       "embed": {
@@ -758,7 +763,6 @@
       "backed": null,
       "source": null,
       "links": {
-        "Spotify": "https://open.spotify.com/artist/0eWnyV4cR5qfS6xWtmgrA5",
         "Apple Music": "https://music.apple.com/us/artist/yuri-beats/568246988"
       },
       "embed": {
