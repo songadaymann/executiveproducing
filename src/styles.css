@@ -592,12 +592,12 @@ h1 {
   position: relative;
   isolation: isolate;
   overflow: clip;
-  min-height: 80svh;
+  min-height: 40svh;
   display: grid;
   place-content: center;
   justify-items: center;
-  gap: 24px;
-  padding: 100px var(--gutter);
+  gap: 16px;
+  padding: 50px var(--gutter);
   text-align: center;
 }
 /* The same light as the opening titles, coming up from below this time. */
@@ -613,15 +613,15 @@ h1 {
   margin: 0;
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(25px, 3.8vw, 49px);
-  line-height: 0.9;
-  letter-spacing: -0.02em;
+  font-size: clamp(18px, 1.9vw, 25px);
+  line-height: 1.15;
+  letter-spacing: 0;
 }
 /* The invitation sits under the question, smaller. */
 .end-sub {
   display: block;
   margin-top: 0.45em;
-  font-size: clamp(14px, 1.4vw, 16px);
+  font-size: clamp(13px, 1vw, 14px);
   font-style: italic;
   line-height: 1.2;
   letter-spacing: 0;
