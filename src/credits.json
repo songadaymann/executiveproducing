@@ -695,14 +695,26 @@
       "name": "King Youngblood",
       "role": "Executive Producer",
       "work": "King Youngblood",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "discipline": "Alt-rock band",
+      "base": "Seattle",
+      "bio": "King Youngblood is a Seattle alt-rock band led by frontman Cameron Lavi-Jones, who started it when he was 11. Their album AFROTHUNDA II mixes alt-rock with Afropunk energy and doubles as the soundtrack to a graphic novel and audiobook about the band as rock-and-roll superheroes. Lavi-Jones also co-founded Black & Loud Fest, which grew from a free show in a Seattle parking lot into a festival for Black alternative artists in Seattle, Portland, and New Orleans.",
       "backed": null,
       "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "links": {
+        "Website": "https://www.kingyoungblood.com/",
+        "Black & Loud Fest": "https://www.blackandloudfest.com/",
+        "Northwest Film Forum": "https://givebutter.com/kAyD9i",
+        "Instagram": "https://www.instagram.com/kingyoungbloodmusic/",
+        "X": "https://x.com/kingyoungbloood",
+        "YouTube": "https://www.youtube.com/@KingYoungblood"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/0rkFwrt6d0qf3UTpaURtTj",
+        "title": "King Youngblood on Spotify"
+      },
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb4ffb24064ad850096a2909a2",
+      "imageAlt": "King Youngblood, four band members in leather jackets, in black and white"
     },
     {
       "slug": "la-equis",
