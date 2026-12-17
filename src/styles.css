@@ -615,7 +615,7 @@ h1 {
   margin: 0;
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(60px, 12vw, 160px);
+  font-size: clamp(44px, 7vw, 96px);
   line-height: 0.9;
   letter-spacing: -0.02em;
 }
@@ -623,7 +623,7 @@ h1 {
 .end-ask {
   display: block;
   margin-bottom: 0.35em;
-  font-size: clamp(24px, 3.4vw, 40px);
+  font-size: clamp(20px, 2.6vw, 30px);
   font-style: italic;
   line-height: 1.2;
   letter-spacing: 0;
