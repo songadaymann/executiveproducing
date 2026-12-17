@@ -257,17 +257,15 @@ h1 {
 .approach { max-width: 900px; margin: 0 auto; }
 
 .statement {
-  margin: 0 auto clamp(40px, 6vw, 68px);
+  margin: 0 auto;
   text-align: center;
   font-family: var(--serif);
-  font-size: clamp(24.5px, 4.5vw, 50px);
-  line-height: 1.1;
+  font-size: clamp(19px, 2.3vw, 27px);
+  line-height: 1.35;
 }
 /* Three lines that stay three lines: when one has to wrap, the gap still shows where it ends. */
 .statement span { display: block; text-wrap: balance; }
 .statement span + span { margin-top: 0.22em; }
-
-/* Each step sits one notch further in than the last and reads a little brighter. */
 
 /* ---------- The credits ---------- */
 
