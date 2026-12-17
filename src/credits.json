@@ -605,6 +605,11 @@
         "Instagram": "https://www.instagram.com/jameecornelia/",
         "X": "https://x.com/JameeCornelia"
       },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/7m4D0oqeEZ4KReVDWRRLEV",
+        "title": "Jamee Cornelia on Spotify"
+      },
       "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/7063e17b-8b83-4144-b7d2-4bac4d173936?crop=840px,290px,2000px,2000px&resize=480,480&ssl=1",
       "imageAlt": "Jamee Cornelia on a yellow stool, chin on fist, in a black cap and a white shirt hung with patterned ties"
     }
