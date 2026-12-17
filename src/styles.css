@@ -613,7 +613,7 @@ h1 {
   margin: 0;
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(32px, 4.4vw, 56px);
+  font-size: clamp(25px, 3.8vw, 49px);
   line-height: 0.9;
   letter-spacing: -0.02em;
 }
@@ -621,7 +621,7 @@ h1 {
 .end-sub {
   display: block;
   margin-top: 0.45em;
-  font-size: clamp(17px, 1.9vw, 23px);
+  font-size: clamp(14px, 1.4vw, 16px);
   font-style: italic;
   line-height: 1.2;
   letter-spacing: 0;
