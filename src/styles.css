@@ -619,6 +619,16 @@ h1 {
   line-height: 0.9;
   letter-spacing: -0.02em;
 }
+/* The question sits above the big line, smaller. */
+.end-ask {
+  display: block;
+  margin-bottom: 0.35em;
+  font-size: clamp(24px, 3.4vw, 40px);
+  font-style: italic;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: var(--muted);
+}
 /* The 404 page is this card on its own, so it fills the screen and has nothing above it to rule off. */
 main.end { min-height: 100svh; }
 main.end::after { content: none; }
