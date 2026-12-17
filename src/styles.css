@@ -255,12 +255,16 @@ h1 {
 /* ---------- Culture Over Content ---------- */
 
 .approach { max-width: 900px; margin: 0 auto; }
+/* A short statement, so a smaller heading and less room than the bigger sections. */
+#approach { padding-block: clamp(44px, 6vw, 72px); }
+#approach .section-head { margin-bottom: clamp(16px, 2.4vw, 24px); }
+#approach-title { font-size: clamp(30px, 4.2vw, 48px); }
 
 .statement {
   margin: 0 auto;
   text-align: center;
   font-family: var(--serif);
-  font-size: clamp(19px, 2.3vw, 27px);
+  font-size: clamp(21px, 2.7vw, 31px);
   line-height: 1.35;
 }
 /* Three lines that stay three lines: when one has to wrap, the gap still shows where it ends. */
