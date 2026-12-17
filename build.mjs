@@ -95,7 +95,7 @@ async function renderCredit(c) {
 async function renderEntry(c) {
   // An artist with nothing to open yet is just a name.
   if (!c.bio && !c.url) return `
-            <li class="entry entry-plain" id="${esc(c.slug)}"><span class="entry-name">${esc(c.name)}</span></li>`;
+            <li class="entry entry-plain" id="${esc(c.slug)}"><span class="entry-name">${esc(c.name)}</span>${c.work ? `<span class="entry-sub"><span class="work">${esc(c.work)}</span></span>` : ''}</li>`;
   const photo = await media(c.image) ?? c.imageUrl;
   const sub = c.url
     ? `<span class="entry-domain">${esc(host(c.url))}</span>`
