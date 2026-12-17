@@ -8,31 +8,16 @@
     "lede": "A Seattle music nerd who pays for the work <strong>before it exists</strong>: albums, short films, tours, residencies, podcasts, and books by independent artists.",
     "notes": [
       "C.Y. Lee grew up surrounded by music. He studied architecture and computer science at MIT, where college radio and DJing pulled him into house and hip-hop.",
-      "He went on to the MIT Media Lab, Apple, Microsoft, RealNetworks and Amazon, plus a run of social software startups. He got to RealNetworks just as Napster was turning the record business upside down. Since then he’s been focused on how music reaches listeners, and how money gets back to artists.",
+      "He went on to the MIT Media Lab, Apple, Microsoft, RealNetworks and Amazon, plus a run of social software startups. He got to RealNetworks just as Napster was turning the record business upside down. Since then he’s been focused on how music reaches listeners, and how capital gets back to artists.",
       "He co-founded Music Nerd with Carl Tydingco. As a patron, he funds albums, films, tours and books before they exist, and takes an executive producer credit. He backs more than three dozen independent creatives, including Latashá, Justin Boreta, Rae Isla, Sound of Fractures and Sleevenote.",
-      "His pitch to people who made their money outside the arts is to treat backing an artist like a luxury good worth buying."
+      "His pitch to people who built their capital outside the arts is to treat backing an artist like a luxury good worth buying."
     ],
     "facts": [
-      [
-        "Based in",
-        "Seattle"
-      ],
-      [
-        "Studied",
-        "MIT"
-      ],
-      [
-        "Built software at",
-        "Apple, Microsoft, RealNetworks"
-      ],
-      [
-        "Co-founded",
-        "Music Nerd (2013), with Carl Tydingco"
-      ],
-      [
-        "Off the clock",
-        "Coffee, cheap old cars, and the Nürburgring"
-      ]
+      ["Based in", "Seattle"],
+      ["Studied", "MIT"],
+      ["Built software at", "Apple, Microsoft, RealNetworks"],
+      ["Co-founded", "Music Nerd (2013), with Carl Tydingco"],
+      ["Off the clock", "Coffee, cheap old cars, and the Nürburgring"]
     ],
     "links": {
       "Instagram": "https://www.instagram.com/cxy/",
@@ -50,7 +35,7 @@
       "We can weave the culture we want to see"
     ]
   },
-  "creditsIntro": "The artists C.Y. backs, and the work his money helped make: albums, short films, a tour, a residency, a podcast, a photo book. Open any credit for the story and the music.",
+  "creditsIntro": "The artists C.Y. backs, and the work his capital helped make: albums, short films, a tour, a residency, a podcast, a photo book. Open any credit for the story and the music.",
   "featuredCredits": [
     ["sound-of-fractures", "Sound of Fractures"],
     ["rae-isla", "Rae Isla"],
@@ -58,8 +43,8 @@
     ["latasha", "LATASHÁ"],
     ["iman-europe", "Iman Europe"],
     ["forrest-mortifee", "Forrest Mortifee"],
-    ["song-a-day", "Song a Day Mann"],
-    ["fridays-at-the-park", "Fridays at The Park"],
+    ["song-a-day", "Jonathan Mann"],
+    ["the-park", "The Park"],
     ["vivid-fever-dreams", "Vivid Fever Dreams"]
   ],
   "projects": [
@@ -188,6 +173,32 @@
           "links": {
             "Website": "https://grytrunclub.com",
             "Instagram": "https://www.instagram.com/grytrunclub/"
+          }
+        },
+        {
+          "slug": "byso",
+          "name": "Boston Youth Symphony Orchestras",
+          "url": "https://www.bysoweb.org",
+          "discipline": "Youth orchestras",
+          "base": "Boston",
+          "bio": "Boston Youth Symphony Orchestras has trained young musicians since 1958. Each year it auditions about 850 students from across New England, ages 5 to 18, for a family of full orchestras, string-training groups, and chamber ensembles. Its flagship, the Boston Youth Symphony, stages an opera every season with professional soloists, and its Intensive Community Program brings serious music training to kids across the city.",
+          "backed": null,
+          "source": null,
+          "links": {
+            "Website": "https://www.bysoweb.org"
+          }
+        },
+        {
+          "slug": "independently-yours",
+          "name": "Independently Yours",
+          "url": "https://iymusic.org",
+          "discipline": "Nonprofit accelerator",
+          "base": null,
+          "bio": "Independently Yours is a nonprofit accelerator that trains independent musicians on the business side of their careers.",
+          "backed": null,
+          "source": null,
+          "links": {
+            "Website": "https://iymusic.org"
           }
         }
       ]
@@ -323,7 +334,7 @@
       "slug": "song-a-day",
       "name": "Jonathan Mann",
       "role": "Executive Producer",
-      "work": "We All Make A Platformer",
+      "work": "Song a Day Labs",
       "discipline": "Songwriter, game maker",
       "base": null,
       "bio": "Jonathan Mann has written and recorded a song every day since January 1, 2009, which earned him a Guinness World Record. He also makes games, including WAMP (We All Make A Platformer), where everyone builds a room and then plays everyone else’s. He made this website.",
@@ -428,47 +439,6 @@
       "imageAlt": "Iman Europe with long braids in blue light"
     },
     {
-      "slug": "maceagon-voyce",
-      "name": "MacEagon Voyce",
-      "role": "Executive Producer",
-      "work": "Braneworld · Guided by Voyces",
-      "discipline": "Writer, musician",
-      "base": "London",
-      "bio": "MacEagon Voyce is a London writer and musician building Braneworld, a world that unfolds across a music release, a novel, a conversation series, and a live-performance framework called Meridians. He writes Guided by Voyces, a newsletter about music and the art of becoming, and his patrons get written into the story as characters.",
-      "backed": "One of two executive producers of Guided by Voyces and Braneworld, alongside the Kernel community. He has his own character in the story.",
-      "source": "https://guidedbyvoyces.substack.com/p/executive-producers",
-      "links": {
-        "Guided by Voyces": "https://guidedbyvoyces.substack.com"
-      },
-      "embed": null,
-      "image": "artists/maceagon-voyce.webp",
-      "imageAlt": "Black-and-white portrait of MacEagon Voyce"
-    },
-    {
-      "slug": "duo-do",
-      "name": "Dúo Dø",
-      "role": "Executive Producer",
-      "work": "Japan Tour 2026",
-      "discipline": "Duo",
-      "base": "Buenos Aires",
-      "bio": "Dúo Dø is singer and percussionist Clementine Esquivel and guitarist Santiago Reos, who have been making genre-free R&B, neo-soul, jazz, and hip-hop in Buenos Aires since 2015. They produce their own records, have released more than thirty of them, and have a long love affair with Japan: their first tour there, in 2023, took them through Tokyo, Osaka, Kyoto, and Kobe.",
-      "backed": "Executive producer of the 2026 Japan tour, and he matches every new contribution from their community dollar for dollar.",
-      "source": "https://www.instagram.com/duodomusica/p/Deqf3QoEZA0/",
-      "links": {
-        "Instagram": "https://www.instagram.com/duodomusica/",
-        "Bandcamp": "https://duodomusica.bandcamp.com",
-        "Spotify": "https://open.spotify.com/artist/37pRFqq0GsFPs2oQc3Cvgh",
-        "YouTube": "https://www.youtube.com/@duodomusica"
-      },
-      "embed": {
-        "type": "youtube",
-        "id": "3PXDarRMPvw",
-        "title": "Live in Kyoto, Japan Tour 2023 (full show)"
-      },
-      "image": "artists/duo-do.webp",
-      "imageAlt": "Clementine Esquivel and Santiago Reos of Dúo Dø"
-    },
-    {
       "slug": "amerge",
       "name": "Amerge",
       "role": "Executive Producer",
@@ -504,13 +474,13 @@
       "imageAlt": "Trevor M. Banta playing a bass guitar in a studio, in black and white"
     },
     {
-      "slug": "fridays-at-the-park",
-      "name": "Fridays at The Park",
+      "slug": "the-park",
+      "name": "The Park",
       "role": "Executive Producer",
-      "work": "A new song every Friday",
+      "work": "Fridays at the Park",
       "discipline": "Recording collective and nonprofit",
       "base": "Los Angeles",
-      "bio": "Fridays at The Park is a circle of musician friends who write, record, mix, master, and release a new song every Friday, with a rotating cast that has included guitarist and skater Ray Barbee. They’ve put out three seasons of those songs as The Park. As a nonprofit it also fiscally sponsors other artists, so gifts to them are tax-deductible.",
+      "bio": "The Park is a circle of musician friends who write, record, mix, master, and release a new song every Friday, with a rotating cast that has included guitarist and skater Ray Barbee. They’ve put out three seasons of those songs as Fridays at the Park. As a nonprofit it also fiscally sponsors other artists, so gifts to them are tax-deductible.",
       "backed": null,
       "source": null,
       "links": {
@@ -521,56 +491,10 @@
       "embed": {
         "type": "spotify",
         "id": "album/7rxVRh6B4yhj0qKO2tqGal",
-        "title": "Fridays at The Park, Season 1"
+        "title": "Fridays at the Park, Season 1"
       },
       "image": "artists/fridays-at-the-park.webp",
       "imageAlt": "Season 1 cover: a contact sheet of black-and-white photos"
-    },
-    {
-      "slug": "yuri-rybak",
-      "name": "Yuri Rybak",
-      "role": "Executive Producer",
-      "work": null,
-      "discipline": "Hip-hop producer, pianist",
-      "base": "Philadelphia",
-      "bio": "Yuri Rybak is a hip-hop producer and pianist best known for co-producing Lil Dicky’s double-platinum “Molly” with Streetrunner. He produced YC the Cynic’s EP Good Morning, Midnight, made the instrumental album Future Movements for Earth People, and released One Day It May Matter with Darko the Super in 2022.",
-      "backed": null,
-      "source": null,
-      "links": {
-        "Spotify": "https://open.spotify.com/artist/0eWnyV4cR5qfS6xWtmgrA5",
-        "Apple Music": "https://music.apple.com/us/artist/yuri-beats/568246988"
-      },
-      "embed": {
-        "type": "spotify",
-        "id": "artist/0eWnyV4cR5qfS6xWtmgrA5",
-        "title": "Yuri Rybak on Spotify"
-      },
-      "image": "artists/yuri-beats.webp",
-      "imageAlt": "Cover of Future Movements for Earth People: an astronaut in a white corridor"
-    },
-    {
-      "slug": "la-equis",
-      "name": "LA EQUIS",
-      "role": "Executive Producer",
-      "work": "El Niño Maravilla",
-      "discipline": "Reggaeton artist, producer",
-      "base": "From Caguas, Puerto Rico",
-      "bio": "For years he recorded as Xcelencia, blending reggaeton with electronic music, hip-hop, and Latin pop and running his career like a product studio, down to building his own tools for fans. His 2016 album Enigma won an Independent Music Award. As LA EQUIS he released El Niño Maravilla in February 2026, with an interactive world of its own at maravilla.city.",
-      "backed": "One of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd.",
-      "source": "https://musicnerds.substack.com/p/music-nerd-platform-update-cb9",
-      "links": {
-        "El Niño Maravilla": "https://maravilla.city",
-        "Instagram": "https://www.instagram.com/xcelencia/",
-        "Spotify": "https://open.spotify.com/artist/7c34Wg8HcWO9BWhHLwiXsr",
-        "YouTube": "https://www.youtube.com/@xcelencia"
-      },
-      "embed": {
-        "type": "youtube",
-        "id": "-0Lz5xoOWkY",
-        "title": "CHAMAKITO, by LA EQUIS (official video)"
-      },
-      "image": "artists/la-equis.webp",
-      "imageAlt": "Illustrated portrait of LA EQUIS in white sunglasses"
     },
     {
       "slug": "vivid-fever-dreams",
@@ -673,6 +597,207 @@
       "imageAlt": "Jamee Cornelia on a yellow stool, chin on fist, in a black cap and a white shirt hung with patterned ties"
     }
   ],
+  "secondTier": [
+    {
+      "slug": "jon-waltz",
+      "name": "Jon Waltz",
+      "role": "Executive Producer",
+      "work": null,
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "mary-maguire",
+      "name": "Mary Maguire",
+      "role": "Executive Producer",
+      "work": null,
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "dutchyyy",
+      "name": "Dutchyyy",
+      "role": "Executive Producer",
+      "work": null,
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "sassy",
+      "name": "Sassy",
+      "role": "Executive Producer",
+      "work": null,
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "claire-mirran",
+      "name": "Claire Mirran",
+      "role": "Executive Producer",
+      "work": null,
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "king-youngblood",
+      "name": "King Youngblood",
+      "role": "Executive Producer",
+      "work": null,
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "la-equis",
+      "name": "LA EQUIS",
+      "role": "Executive Producer",
+      "work": "El Niño Maravilla",
+      "discipline": "Reggaeton artist, producer",
+      "base": "From Caguas, Puerto Rico",
+      "bio": "For years he recorded as Xcelencia, blending reggaeton with electronic music, hip-hop, and Latin pop and running his career like a product studio, down to building his own tools for fans. His 2016 album Enigma won an Independent Music Award. As LA EQUIS he released El Niño Maravilla in February 2026, with an interactive world of its own at maravilla.city.",
+      "backed": "One of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd.",
+      "source": "https://musicnerds.substack.com/p/music-nerd-platform-update-cb9",
+      "links": {
+        "El Niño Maravilla": "https://maravilla.city",
+        "Instagram": "https://www.instagram.com/xcelencia/",
+        "Spotify": "https://open.spotify.com/artist/7c34Wg8HcWO9BWhHLwiXsr",
+        "YouTube": "https://www.youtube.com/@xcelencia"
+      },
+      "embed": {
+        "type": "youtube",
+        "id": "-0Lz5xoOWkY",
+        "title": "CHAMAKITO, by LA EQUIS (official video)"
+      },
+      "image": "artists/la-equis.webp",
+      "imageAlt": "Illustrated portrait of LA EQUIS in white sunglasses"
+    },
+    {
+      "slug": "domino",
+      "name": "Domino",
+      "role": "Executive Producer",
+      "work": null,
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "andres-botero",
+      "name": "Andres Botero",
+      "role": "Executive Producer",
+      "work": null,
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "yuri-rybak",
+      "name": "Yuri Rybak",
+      "role": "Executive Producer",
+      "work": null,
+      "discipline": "Hip-hop producer, pianist",
+      "base": "Philadelphia",
+      "bio": "Yuri Rybak is a hip-hop producer and pianist best known for co-producing Lil Dicky’s double-platinum “Molly” with Streetrunner. He produced YC the Cynic’s EP Good Morning, Midnight, made the instrumental album Future Movements for Earth People, and released One Day It May Matter with Darko the Super in 2022.",
+      "backed": null,
+      "source": null,
+      "links": {
+        "Spotify": "https://open.spotify.com/artist/0eWnyV4cR5qfS6xWtmgrA5",
+        "Apple Music": "https://music.apple.com/us/artist/yuri-beats/568246988"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/0eWnyV4cR5qfS6xWtmgrA5",
+        "title": "Yuri Rybak on Spotify"
+      },
+      "image": "artists/yuri-beats.webp",
+      "imageAlt": "Cover of Future Movements for Earth People: an astronaut in a white corridor"
+    },
+    {
+      "slug": "maceagon-voyce",
+      "name": "MacEagon Voyce",
+      "role": "Executive Producer",
+      "work": "Braneworld · Guided by Voyces",
+      "discipline": "Writer, musician",
+      "base": "London",
+      "bio": "MacEagon Voyce is a London writer and musician building Braneworld, a world that unfolds across a music release, a novel, a conversation series, and a live-performance framework called Meridians. He writes Guided by Voyces, a newsletter about music and the art of becoming, and his patrons get written into the story as characters.",
+      "backed": "One of two executive producers of Guided by Voyces and Braneworld, alongside the Kernel community. He has his own character in the story.",
+      "source": "https://guidedbyvoyces.substack.com/p/executive-producers",
+      "links": {
+        "Guided by Voyces": "https://guidedbyvoyces.substack.com"
+      },
+      "embed": null,
+      "image": "artists/maceagon-voyce.webp",
+      "imageAlt": "Black-and-white portrait of MacEagon Voyce"
+    },
+    {
+      "slug": "duo-do",
+      "name": "Dúo Dø",
+      "role": "Executive Producer",
+      "work": "Japan Tour 2026",
+      "discipline": "Duo",
+      "base": "Buenos Aires",
+      "bio": "Dúo Dø is singer and percussionist Clementine Esquivel and guitarist Santiago Reos, who have been making genre-free R&B, neo-soul, jazz, and hip-hop in Buenos Aires since 2015. They produce their own records, have released more than thirty of them, and have a long love affair with Japan: their first tour there, in 2023, took them through Tokyo, Osaka, Kyoto, and Kobe.",
+      "backed": "Executive producer of the 2026 Japan tour, and he matches every new contribution from their community dollar for dollar.",
+      "source": "https://www.instagram.com/duodomusica/p/Deqf3QoEZA0/",
+      "links": {
+        "Instagram": "https://www.instagram.com/duodomusica/",
+        "Bandcamp": "https://duodomusica.bandcamp.com",
+        "Spotify": "https://open.spotify.com/artist/37pRFqq0GsFPs2oQc3Cvgh",
+        "YouTube": "https://www.youtube.com/@duodomusica"
+      },
+      "embed": {
+        "type": "youtube",
+        "id": "3PXDarRMPvw",
+        "title": "Live in Kyoto, Japan Tour 2023 (full show)"
+      },
+      "image": "artists/duo-do.webp",
+      "imageAlt": "Clementine Esquivel and Santiago Reos of Dúo Dø"
+    }
+  ],
   "interviews": [
     {
       "title": "Villain Origin Stories, with TK",
@@ -696,7 +821,7 @@
       "title": "On the difficult conversations around music and money",
       "url": "https://musicx.substack.com/p/on-the-difficult-conversations-around",
       "youtube": "YlqcUXmMKHs",
-      "description": "On the MUSIC x podcast, C.Y. and William Morgan of Restless Egg compare two ways to fund culture: giving the money away, and investing it."
+      "description": "On the MUSIC x podcast, C.Y. and William Morgan of Restless Egg compare two ways to fund culture: giving the capital away, and investing it."
     },
     {
       "title": "The Modern Gala",

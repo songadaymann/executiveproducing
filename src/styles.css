@@ -513,6 +513,8 @@ h1 {
 .entry-sub .work { font: italic 400 17px/1.2 var(--serif); color: var(--ink); opacity: 0.8; }
 .entry summary:hover .entry-name, .entry:target .entry-name, .entry details[open] .entry-name { color: var(--accent); }
 .entry details[open] summary::after { transform: rotate(45deg); color: var(--accent); }
+.entry-plain { padding: 15px 0 14px; }
+.second-tier .entry-name { font-size: clamp(23px, 2.2vw, 28px); }
 
 /* The card a row opens has one column's width to work with, so it stacks: photo and label, then the story. */
 .entry .credit-card {

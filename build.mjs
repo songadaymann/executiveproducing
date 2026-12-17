@@ -93,6 +93,9 @@ async function renderCredit(c) {
 // A compact row that opens the same card. Under the name, a credit shows its project;
 // a project (anything with a url) shows its domain.
 async function renderEntry(c) {
+  // An artist with nothing to open yet is just a name.
+  if (!c.bio && !c.url) return `
+            <li class="entry entry-plain" id="${esc(c.slug)}"><span class="entry-name">${esc(c.name)}</span></li>`;
   const photo = await media(c.image) ?? c.imageUrl;
   const sub = c.url
     ? `<span class="entry-domain">${esc(host(c.url))}</span>`
@@ -123,6 +126,7 @@ async function renderColumns(items) {
 const cy = data.cy;
 const credits = (await Promise.all(data.credits.map(renderCredit))).join('');
 const moreCredits = await renderColumns(data.moreCredits);
+const secondTier = await renderColumns(data.secondTier);
 const featuredCredits = data.featuredCredits.map(([slug, name]) => `<a href="#${esc(slug)}">${esc(name)}</a>`).join(', ');
 
 const { approach } = data;
@@ -237,6 +241,10 @@ const html = `<!doctype html>
       </ol>
       <div class="entry-group more-credits reveal">
         ${moreCredits}
+      </div>
+      <div class="entry-group more-credits second-tier reveal" id="more-artists">
+        <h3 class="label slate subhead">More artists</h3>
+        ${secondTier}
       </div>${laterProjectGroups}
     </section>
 
@@ -294,7 +302,7 @@ const missingNote = missingPhotos.length
 const fetchedNote = fetchedPhotos
   ? ` Downloaded ${fetchedPhotos} ${fetchedPhotos === 1 ? 'photo' : 'photos'} from the photo bucket.`
   : '';
-console.log(`Built dist/ with ${data.credits.length + data.moreCredits.length} credits and ${projectCount} projects${missingNote}.${fetchedNote}`);
+console.log(`Built dist/ with ${data.credits.length + data.moreCredits.length + data.secondTier.length} credits and ${projectCount} projects${missingNote}.${fetchedNote}`);
 
 if (requirePhotos && missingPhotos.length) {
   console.error(`
