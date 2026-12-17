@@ -591,7 +591,9 @@
       "base": "Los Angeles, by way of Atlanta",
       "bio": "Jamee Cornelia is a multidisciplinary artist and the founder of Science Fair Co. Her work runs from installations and “dopamine decor” to music and film, and she keeps finding new ideas to test while researching the history of art and experience. Her latest project, Beaker Boi, is Science Fair’s first art toy: a reminder to stay curious, experiment freely, and use art to express yourself. She’s taking it to conventions, vendor markets, pop-ups, and collaborations.",
       "links": {
-        "Prospect": "https://www.prospect.art/artists/jamee-cornelia/beaker-boi"
+        "Prospect": "https://www.prospect.art/artists/jamee-cornelia/beaker-boi",
+        "Instagram": "https://www.instagram.com/jameecornelia/",
+        "X": "https://x.com/JameeCornelia"
       },
       "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/7063e17b-8b83-4144-b7d2-4bac4d173936?crop=840px,290px,2000px,2000px&resize=480,480&ssl=1",
       "imageAlt": "Jamee Cornelia on a yellow stool, chin on fist, in a black cap and a white shirt hung with patterned ties"
@@ -666,6 +668,7 @@
       "source": null,
       "links": {
         "Prospect": "https://www.prospect.art/artists/claire-mirran",
+        "Instagram": "https://www.instagram.com/clairemirran/",
         "Substack": "https://clairemirran.substack.com",
         "X": "https://x.com/MirranClaire"
       },
