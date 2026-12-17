@@ -265,7 +265,7 @@ const html = `<!doctype html>
   </main>
 
   <footer class="end" id="contact">
-    <h2><span class="end-ask">Starting your journey into patronage?</span> Let’s talk.</h2>
+    <h2>Starting your journey into patronage? <span class="end-sub">Let’s talk.</span></h2>
     ${linkList(cy.links)}
     <p class="colophon">Site by <a href="https://jonathanmann.net" rel="noopener" target="_blank">Jonathan Mann</a> &amp; <a href="https://www.linkedin.com/in/jade-g/" rel="noopener" target="_blank">Jade Sophie-Claire</a>. <a href="https://github.com/songadaymann/executiveproducing" rel="noopener" target="_blank">Source</a></p>
   </footer>

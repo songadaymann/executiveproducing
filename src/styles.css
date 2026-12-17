@@ -617,10 +617,10 @@ h1 {
   line-height: 0.9;
   letter-spacing: -0.02em;
 }
-/* The question sits above the big line, smaller. */
-.end-ask {
+/* The invitation sits under the question, smaller. */
+.end-sub {
   display: block;
-  margin-bottom: 0.35em;
+  margin-top: 0.45em;
   font-size: clamp(17px, 1.9vw, 23px);
   font-style: italic;
   line-height: 1.2;
