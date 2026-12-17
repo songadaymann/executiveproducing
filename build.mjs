@@ -121,7 +121,6 @@ async function renderColumns(items) {
 }
 
 const cy = data.cy;
-const portrait = await media(cy.image);
 const credits = (await Promise.all(data.credits.map(renderCredit))).join('');
 const moreCredits = await renderColumns(data.moreCredits);
 const featuredCredits = data.featuredCredits.map(([slug, name]) => `<a href="#${esc(slug)}">${esc(name)}</a>`).join(', ');
@@ -207,10 +206,6 @@ const html = `<!doctype html>
   <header class="titles" id="top">
     <div class="titles-main">
       <h1>${esc(cy.name)}</h1>
-      <div class="byline">
-        ${portrait ? `<figure class="portrait"><img src="${esc(portrait)}" alt="${esc(cy.imageAlt)}" width="200" height="200"></figure>` : ''}
-        <p class="lede">${cy.lede}</p>
-      </div>
     </div>
   </header>
 

@@ -189,30 +189,6 @@ h1 {
   text-shadow: 0 0 90px rgba(240, 166, 58, 0.2);
 }
 
-.byline {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  max-width: 620px;
-  text-align: left;
-}
-
-.portrait {
-  flex: none;
-  width: 88px;
-  height: 88px;
-  margin: 0;
-  border-radius: 50%;
-  overflow: hidden;
-  box-shadow: 0 0 0 1px var(--faint), 0 0 0 6px var(--bg), 0 0 0 7px var(--faint);
-  filter: grayscale(0.25) contrast(1.05);
-}
-.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
-.lede { margin: 0; color: var(--muted); font-size: clamp(16px, 1.55vw, 19px); line-height: 1.5; }
-.lede strong { color: var(--ink); font-weight: 500; }
-
-
 .button {
   appearance: none;
   display: inline-flex;
@@ -239,7 +215,6 @@ h1 {
 @media (prefers-reduced-motion: no-preference) {
   .titles .slate { animation: rise 0.9s var(--ease) 0.1s both; }
   .titles h1 { animation: title 1.5s var(--ease) 0.25s both; }
-  .titles .byline { animation: rise 0.9s var(--ease) 0.85s both; }
 }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
 @keyframes title { from { opacity: 0; transform: scale(1.05); filter: blur(14px); } }
@@ -291,8 +266,6 @@ h1 {
 /* Three lines that stay three lines: when one has to wrap, the gap still shows where it ends. */
 .statement span { display: block; text-wrap: balance; }
 .statement span + span { margin-top: 0.22em; }
-
-
 
 /* Each step sits one notch further in than the last and reads a little brighter. */
 
@@ -686,10 +659,6 @@ main.end::after { content: none; }
 
 @media (max-width: 720px) {
   body { font-size: 16px; }
-
-  .byline { display: contents; }
-  .portrait { order: -1; width: 124px; height: 124px; margin-bottom: 8px; }
-  .lede { max-width: 30em; text-align: center; }
 
   .credit summary { grid-template-columns: 1fr; text-align: center; row-gap: 6px; }
   .credit-role { text-align: center; }
