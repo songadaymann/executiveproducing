@@ -291,11 +291,11 @@
       "source": "https://www.decential.io/articles/the-modern-gala-how-latasha-and-cy-lee-are-meming-patronage-into-existence",
       "links": {
         "Website": "https://www.callmelatasha.com",
-        "Instagram": "https://www.instagram.com/callmelatasha",
-        "Bandcamp": "https://callmelatasha.bandcamp.com/",
-        "Spotify": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi",
         "In Process": "https://inprocess.world",
-        "Prospect": "https://www.prospect.art/artists/latasha"
+        "Prospect": "https://www.prospect.art/artists/latasha",
+        "Instagram": "https://www.instagram.com/callmelatasha",
+        "Spotify": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi",
+        "Bandcamp": "https://callmelatasha.bandcamp.com/"
       },
       "embed": {
         "type": "bandcamp",
@@ -318,8 +318,8 @@
       "links": {
         "Website": "https://www.soundoffractures.com",
         "Instagram": "https://www.instagram.com/sofractures/",
-        "Bandcamp": "https://sofractures.bandcamp.com",
         "Spotify": "https://open.spotify.com/artist/4syKpCOJEOnegH5QmuGnKk",
+        "Bandcamp": "https://sofractures.bandcamp.com",
         "Substack": "https://soundoffractures.substack.com"
       },
       "embed": {
@@ -342,7 +342,10 @@
       "source": "https://songaday.studio",
       "links": {
         "Song A Day Studio": "https://songaday.studio/#donate",
-        "WAMP": "https://wamp.land/"
+        "WAMP": "https://wamp.land/",
+        "X": "https://x.com/songadaymann",
+        "Bandcamp": "https://jonathanmann.bandcamp.com",
+        "YouTube": "https://www.youtube.com/@songadaymann"
       },
       "embed": null,
       "image": "artists/jonathan-mann.webp",
@@ -384,10 +387,10 @@
       "source": "https://raeisla.bandcamp.com/album/new-frontier",
       "links": {
         "Website": "https://raeisla.com/",
+        "Prospect": "https://www.prospect.art/artists/rae-isla",
         "Instagram": "https://www.instagram.com/raeisla/",
-        "Bandcamp": "https://raeisla.bandcamp.com/",
         "Spotify": "https://open.spotify.com/artist/7dfrA1fYW7chYdftUxLnk5",
-        "Prospect": "https://www.prospect.art/artists/rae-isla"
+        "Bandcamp": "https://raeisla.bandcamp.com/"
       },
       "embed": {
         "type": "bandcamp",
@@ -406,9 +409,9 @@
       "bio": "Justin Boreta co-founded The Glitch Mob in 2006. He makes ambient music as Superposition and released his solo debut, Hear the Listener, in 2025. Boreta: New Era is a public cultural project to create, document, and share journey-based electronic music and the live and visual world around it. It pairs established and emerging artists, with finished recordings, a documented process, and live or filmed performances for the public, plus workshops and open sessions where they fit. Fridays at The Park receives and stewards gifts to the project.",
       "links": {
         "Website": "https://boreta.net/about/",
-        "Bandcamp": "https://boreta.bandcamp.com/",
+        "Instagram": "https://www.instagram.com/boreta",
         "Spotify": "https://open.spotify.com/artist/4pk4xXNYrYeJpf82VJJwLo",
-        "Instagram": "https://www.instagram.com/boreta"
+        "Bandcamp": "https://boreta.bandcamp.com/"
       },
       "imageUrl": "https://i0.wp.com/boreta.net/wp-content/uploads/2023/06/230307-Boreta-0378-ScreenRes-1-2048x1366-1.jpg?crop=575px,200px,1000px,1000px&resize=480,480&ssl=1",
       "imageAlt": "Boreta in a dark turtleneck, half in shadow, against a green and blue background"
@@ -426,11 +429,11 @@
       "backed": "Executive-produced the “ego death” short film and song (July 2026), which passed a million views in two days.",
       "source": "https://beattrotterz.com/2026/07/24/iman-europe-ego-death-the-official-short-film/",
       "links": {
-        "Instagram": "https://www.instagram.com/imaneurope/",
-        "YouTube": "https://www.youtube.com/@ImanEurope",
         "Website": "https://www.ingle.haus/",
+        "Instagram": "https://www.instagram.com/imaneurope/",
         "Spotify": "https://open.spotify.com/artist/6adkmtXg0Qlmahg9SxNVl0",
-        "Substack": "https://imaneurope.substack.com"
+        "Substack": "https://imaneurope.substack.com",
+        "YouTube": "https://www.youtube.com/@ImanEurope"
       },
       "embed": {
         "type": "youtube",
@@ -510,10 +513,10 @@
       "source": "https://www.prospect.art/artists/vivid-fever-dreams",
       "links": {
         "Website": "https://vividfeverdreams.xyz",
+        "Prospect": "https://www.prospect.art/artists/vivid-fever-dreams",
         "Instagram": "https://www.instagram.com/vividfeverdreams/",
         "Spotify": "https://open.spotify.com/artist/3dHXdkbMefKGG2ydXFMCHW",
-        "YouTube": "https://www.youtube.com/@vividfeverdreams",
-        "Prospect": "https://www.prospect.art/artists/vivid-fever-dreams"
+        "YouTube": "https://www.youtube.com/@vividfeverdreams"
       },
       "embed": {
         "type": "spotify",
@@ -535,9 +538,9 @@
       "source": "https://blackdavemk2.bandcamp.com/album/that-time-i-found-an-abandoned-mech-and-it-turned-out-to-be-a-gundam-and-i-became-the-greatest-pilot-in-the-universe",
       "links": {
         "Website": "https://blackdave.xyz/",
+        "Prospect": "https://www.prospect.art/artists/black-dave",
         "Instagram": "https://www.instagram.com/blackdave.xyz/",
-        "Bandcamp": "https://blackdavemk2.bandcamp.com/album/that-time-i-found-an-abandoned-mech-and-it-turned-out-to-be-a-gundam-and-i-became-the-greatest-pilot-in-the-universe",
-        "Prospect": "https://www.prospect.art/artists/black-dave"
+        "Bandcamp": "https://blackdavemk2.bandcamp.com/album/that-time-i-found-an-abandoned-mech-and-it-turned-out-to-be-a-gundam-and-i-became-the-greatest-pilot-in-the-universe"
       },
       "embed": {
         "type": "spotify",
@@ -558,10 +561,10 @@
       "backed": null,
       "source": null,
       "links": {
-        "X": "https://x.com/MuseByMonday",
         "Project Phäros": "https://x.com/projpharos",
-        "Interview": "https://og.rarible.com/blog/project-pharos/",
-        "Prospect": "https://www.prospect.art/artists/matt-monday"
+        "Prospect": "https://www.prospect.art/artists/matt-monday",
+        "X": "https://x.com/MuseByMonday",
+        "Interview": "https://og.rarible.com/blog/project-pharos/"
       },
       "imageUrl": "/photos/matt-monday.jpg",
       "imageAlt": "Matt Monday smiling in a studio, in a black T-shirt"
@@ -671,8 +674,8 @@
       "links": {
         "Prospect": "https://www.prospect.art/artists/claire-mirran",
         "Instagram": "https://www.instagram.com/clairemirran/",
-        "Substack": "https://clairemirran.substack.com",
-        "X": "https://x.com/MirranClaire"
+        "X": "https://x.com/MirranClaire",
+        "Substack": "https://clairemirran.substack.com"
       },
       "embed": null,
       "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/16c0d148-d647-4ff5-8567-d791b686f79c?crop=320px,180px,1600px,1600px&resize=480,480&ssl=1",
@@ -795,8 +798,8 @@
       "source": "https://www.instagram.com/duodomusica/p/Deqf3QoEZA0/",
       "links": {
         "Instagram": "https://www.instagram.com/duodomusica/",
-        "Bandcamp": "https://duodomusica.bandcamp.com",
         "Spotify": "https://open.spotify.com/artist/37pRFqq0GsFPs2oQc3Cvgh",
+        "Bandcamp": "https://duodomusica.bandcamp.com",
         "YouTube": "https://www.youtube.com/@duodomusica"
       },
       "embed": {
