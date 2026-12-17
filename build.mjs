@@ -82,8 +82,8 @@ async function renderCredit(c) {
       <li class="credit reveal" id="${esc(c.slug)}">
         <details>
           <summary${photo ? ` data-peek="${esc(photo)}"` : ''}>
-            <span class="credit-role">${c.work ? `<span class="work">${esc(c.work)}</span>` : ''}</span>
             <span class="credit-name">${esc(c.name)}</span>
+            <span class="credit-role">${c.work ? `<span class="work">${esc(c.work)}</span>` : ''}</span>
           </summary>
           ${renderCard(c, photo)}
         </details>
