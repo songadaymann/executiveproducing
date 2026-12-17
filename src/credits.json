@@ -659,14 +659,19 @@
       "name": "Claire Mirran",
       "role": "Executive Producer",
       "work": "Gnosis",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "discipline": "Storytelling, music, sound design",
+      "base": "Los Angeles",
+      "bio": "Claire Mirran is a multidisciplinary artist exploring identity, sovereignty, and the line between the seen and unseen worlds. Born in the U.S. and raised across Africa and the Middle East, she spent years in technology and creative business, and co-founded a creative venture studio that grew a science-fiction universe through music, storytelling, and immersive experiences. Now she’s making her own work across film, music, and writing, starting with ARRIVAL and its live project, Gnosis.",
       "backed": null,
       "source": null,
-      "links": {},
+      "links": {
+        "Prospect": "https://www.prospect.art/artists/claire-mirran",
+        "Substack": "https://clairemirran.substack.com",
+        "X": "https://x.com/MirranClaire"
+      },
       "embed": null,
-      "image": null
+      "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/16c0d148-d647-4ff5-8567-d791b686f79c?crop=320px,180px,1600px,1600px&resize=480,480&ssl=1",
+      "imageAlt": "Black-and-white portrait of Claire Mirran, hair pinned up, looking into the camera"
     },
     {
       "slug": "king-youngblood",
