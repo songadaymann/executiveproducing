@@ -18,7 +18,7 @@ No install step and no keys. The build is a Node script (`build.mjs`, Node 20+) 
 Everything on the page comes from [`src/credits.json`](src/credits.json):
 
 - `cy`: the title card, About text, facts, and contact links.
-- `credits`: the handful of artists that roll large, in order. `role` and `work` are the left column, `name` the right. `backed` and `source` say what C.Y. funded and where it's documented. `embed` is an optional player (`spotify` with an id like `album/…`, `bandcamp` with `album=…`, `youtube` with a video id).
+- `credits`: the handful of artists that roll large, in order. `role` and `work` are the left column, `name` the right. `backed` says what C.Y. funded; `source` records where that's documented and isn't shown on the site. `embed` is an optional player (`spotify` with an id like `album/…`, `bandcamp` with `album=…`, `youtube` with a video id).
 - `moreCredits`: every other artist, same fields, shown as two columns of compact rows. Move an entry between the two lists to promote or demote it.
 - `projects`: the groups of projects. The first fills the Patronage Portfolio section under a small "Projects" subhead; each later one (Documentaries) follows the artists under a small subhead. An item takes the same fields as a credit, minus `role` and `work`, plus a `url` whose domain shows under the name.
 - A credit or project without an `image` can use an `imageUrl`, a square photo loaded from its owner's site, or `/photos/<name>.jpg` for one of the few kept in `src/photos/`.

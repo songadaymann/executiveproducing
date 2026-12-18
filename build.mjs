@@ -61,7 +61,7 @@ function renderCard(c, photo) {
     ? `<div class="embed" data-type="${esc(c.embed.type)}" data-id="${esc(c.embed.id)}" data-title="${esc(c.embed.title)}"></div>`
     : '';
   const backed = c.backed
-    ? `<div class="credit-backed"><p class="label">C.Y.’s part</p><p>${esc(c.backed)}${c.source ? ` <a href="${esc(c.source)}" rel="noopener" target="_blank">Source</a>` : ''}</p></div>`
+    ? `<div class="credit-backed"><p class="label">C.Y.’s part</p><p>${esc(c.backed)}</p></div>`
     : '';
   return `<div class="credit-card${photo ? '' : ' no-image'}">
             ${photo ? `<div class="credit-photo"><img src="${esc(photo)}" alt="${esc(c.imageAlt ?? c.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="480"></div>` : ''}
