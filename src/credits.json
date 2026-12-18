@@ -823,15 +823,28 @@
       "slug": "andres-botero",
       "name": "Andres Botero",
       "role": "Executive Producer",
-      "work": "Visible Operator",
-      "discipline": null,
-      "base": null,
-      "bio": null,
-      "backed": null,
+      "work": "Visible Creative Operator",
+      "discipline": "Music producer, artist",
+      "base": "Cali, Colombia",
+      "bio": "Andres Botero, also known as COLOMBO, is a music producer and artist from Cali, Colombia. He studied at Berklee College of Music, then went home to start the independent label Discosoye, and has produced for iLe, Alkilados, Kevin Roldán, and Kasbeel. After years behind the scenes, he now sings his own songs, including “Santo Mar” and “El Camino del Medio,” from the project Del Mar al Río. Visible Creative Operator brings it all together: the music, short videos on culture and politics in Colombia, and Free Music Tools, a free, open-source site where independent artists can make and sign split agreements in Spanish or English.",
+      "backed": "A patron of Visible Creative Operator, who has supported Andres’s own music since Del Mar al Río.",
       "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "links": {
+        "Website": "https://colombo.mangacreativestudios.com/",
+        "Free Music Tools": "https://freemusictools.org/en",
+        "In Process": "https://www.inprocess.world/0x729f002b41e2ea645adee9722bd93e56b00847a3",
+        "Instagram": "https://www.instagram.com/colomborkrdz/",
+        "X": "https://x.com/colomborkrdz",
+        "TikTok": "https://www.tiktok.com/@colomborkrdz",
+        "LinkedIn": "https://www.linkedin.com/in/andrescolombo"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/7DRT8Nq9pZ9HuwZTSS7L8v",
+        "title": "COLOMBO on Spotify"
+      },
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb7495b19afb05473685fa2dde",
+      "imageAlt": "Andres Botero, also known as COLOMBO"
     },
     {
       "slug": "yuri-rybak",
