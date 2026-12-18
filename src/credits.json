@@ -726,14 +726,28 @@
       "name": "SassyBlack",
       "role": "Executive Producer",
       "work": "House Cat",
-      "discipline": null,
+      "discipline": "Singer, composer, producer, DJ",
       "base": null,
-      "bio": null,
-      "backed": null,
+      "bio": "SassyBlack is Catherine Harris-White, a singer, composer, producer, and DJ who calls her sound “psychedelic soul” and “hologram funk.” She came up in Seattle as half of the duo THEESatisfaction, who released two albums on Sub Pop, before going solo. Her music has been featured on BET’s Twenties and TNT’s Claws, and on Michelle Obama’s Spotify playlist. She also writes for orchestras and chamber ensembles, completed a two-year commission with the National Symphony Orchestra at the Kennedy Center, and teaches songwriting through her workshop, Lyrical Landscaping. House Cat is her fourth album, now in the works.",
+      "backed": "A patron of House Cat since 2025, who also supported her earlier project, 10 Years of SassyBlack.",
       "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "links": {
+        "Website": "https://www.sassyblack.com/",
+        "House Cat": "https://givebutter.com/Gyc5Uv",
+        "Patreon": "https://www.patreon.com/sassyblack",
+        "Instagram": "https://www.instagram.com/sassyblackcat/",
+        "Bandcamp": "https://sassyblack.bandcamp.com/",
+        "SoundCloud": "https://soundcloud.com/sassyblack",
+        "TikTok": "https://www.tiktok.com/@sassyblackcat",
+        "YouTube": "https://www.youtube.com/sassyblackofficial"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/1ktRhnfsaDeCeDVjHIvbjd",
+        "title": "SassyBlack on Spotify"
+      },
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb0d42c8aae8126397940e2785",
+      "imageAlt": "SassyBlack smiling in front of a concrete wall"
     },
     {
       "slug": "claire-mirran",
