@@ -629,6 +629,24 @@
       },
       "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/7063e17b-8b83-4144-b7d2-4bac4d173936?crop=840px,290px,2000px,2000px&resize=480,480&ssl=1",
       "imageAlt": "Jamee Cornelia on a yellow stool, chin on fist, in a black cap and a white shirt hung with patterned ties"
+    },
+    {
+      "slug": "benjamin-james",
+      "name": "Benjamin James",
+      "role": "Executive Producer",
+      "work": "STVDIO",
+      "discipline": "Writer, founder",
+      "base": "London",
+      "bio": "Benjamin James is a former Billboard music tech reporter, and a former artist and producer who once ran a small record label in the north of the UK. He founded STVDIO, a newsletter, research company, and consultancy on the future of music. Every Monday it maps where the industry is heading, for more than 5,000 subscribers. STVDIO has also helped build new music products, including Factory.fm, and in 2026 it published the Independent Music report with Secretly Distribution.",
+      "backed": "An executive producer of STVDIO.",
+      "source": null,
+      "links": {
+        "Substack": "https://stvdio.substack.com/",
+        "LinkedIn": "https://www.linkedin.com/in/benjamin-james-52a245122/"
+      },
+      "embed": null,
+      "imageUrl": "https://substackcdn.com/image/fetch/w_480,h_480,c_fill,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65c60645-9cd4-4423-93c5-5bbf534c8227_1860x1860.png",
+      "imageAlt": "Benjamin James"
     }
   ],
   "secondTier": [
@@ -935,18 +953,31 @@
       "image": null
     },
     {
-      "slug": "heno-mad-keys",
-      "name": "Heno. & Mad Keys",
+      "slug": "heno",
+      "name": "Heno.",
       "role": "Executive Producer",
-      "work": "Healing Out Loud EPs",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "work": "Now That’s What I Call Heno.",
+      "discipline": "Rapper, producer",
+      "base": "From Takoma Park, Maryland",
+      "bio": "Heno. is a first-generation Ethiopian and Eritrean artist and producer from Takoma Park, Maryland, who tells stories about identity and community through music and film. He has worked with Oddisee, Mick Jenkins, JPEGMAFIA, Elujay, and Chaz Bear of Toro y Moi. C.Y. executive produced Healing Out Loud, Heno.’s 2025 project with the producer Mad Keys. Since then, Heno. has released two volumes of Now That’s What I Call Heno., the second in November 2026, and From Takoma With Love, an album with Oddisee.",
       "backed": null,
       "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "links": {
+        "Website": "https://mynameisheno.xyz/",
+        "Instagram": "https://www.instagram.com/mynameisheno/",
+        "X": "https://x.com/mynameisheno",
+        "Bandcamp": "https://mynameisheno.bandcamp.com/",
+        "TikTok": "https://www.tiktok.com/@henoismyname",
+        "YouTube": "https://www.youtube.com/watch?v=dwWepEjQtTE",
+        "Apple Music": "https://music.apple.com/us/artist/heno/1352075132"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/3mr6jeVpPIXBp8IMMb60aD",
+        "title": "Heno. on Spotify"
+      },
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebce7ceee4f3524d198e5c7b21",
+      "imageAlt": "Heno."
     },
     {
       "slug": "supersigil",
@@ -995,24 +1026,6 @@
       },
       "imageUrl": "https://i0.wp.com/images.squarespace-cdn.com/content/v1/6740c08654b1b0491a695333/187f996d-eda2-4829-aa31-f6e2fa77e52f/Ellie_MA_0794.jpg?crop=680px,690px,1250px,1250px&resize=480,480&ssl=1",
       "imageAlt": "Ollella in a denim shirt, leaning on a cello in front of white curtains"
-    },
-    {
-      "slug": "benjamin-james",
-      "name": "Benjamin James",
-      "role": "Executive Producer",
-      "work": "STVDIO",
-      "discipline": "Writer, founder",
-      "base": "London",
-      "bio": "Benjamin James is a former Billboard music tech reporter, and a former artist and producer who once ran a small record label in the north of the UK. He founded STVDIO, a newsletter, research company, and consultancy on the future of music. Every Monday it maps where the industry is heading, for more than 5,000 subscribers. STVDIO has also helped build new music products, including Factory.fm, and in 2026 it published the Independent Music report with Secretly Distribution.",
-      "backed": "An executive producer of STVDIO.",
-      "source": null,
-      "links": {
-        "Substack": "https://stvdio.substack.com/",
-        "LinkedIn": "https://www.linkedin.com/in/benjamin-james-52a245122/"
-      },
-      "embed": null,
-      "imageUrl": "https://substackcdn.com/image/fetch/w_480,h_480,c_fill,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65c60645-9cd4-4423-93c5-5bbf534c8227_1860x1860.png",
-      "imageAlt": "Benjamin James"
     }
   ],
   "interviews": [
