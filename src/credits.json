@@ -276,8 +276,51 @@
           "imageAlt": "TRACE singing into a microphone, in black and white"
         },
         {
-          "slug": "trevor-traynor",
-          "name": "Trevor Traynor",
+          "slug": "trace-get-well",
+          "name": "TRACE: Get Well",
+          "url": "https://www.prospect.art/artists/trace",
+          "discipline": "Feature film, in development",
+          "base": "Los Angeles",
+          "bio": "Get Well is a feature film that Trace Le, who releases music as TRACE, co-wrote with Hannah Leder. Trace is a Vietnamese American musician, writer, and director whose work explores grief, longing, legacy, and family with humor and curiosity.",
+          "links": {
+            "Prospect": "https://www.prospect.art/artists/trace"
+          },
+          "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/8d0f9400-d2e5-4ca5-a173-9946ba5c61eb?crop=0px,40px,674px,674px&resize=480,480&ssl=1",
+          "imageAlt": "TRACE singing into a microphone, in black and white"
+        },
+        {
+          "slug": "trace-no-more-sad-songs",
+          "name": "TRACE: No More Sad Songs",
+          "url": "https://www.prospect.art/artists/trace",
+          "discipline": "Short film",
+          "base": "Los Angeles",
+          "bio": "No More Sad Songs is Trace Le’s debut as a director: a short film inspired by her relationship with her mother, Carol Kim, a famous Vietnamese singer. Trace releases music as TRACE and works across song and film.",
+          "links": {
+            "Prospect": "https://www.prospect.art/artists/trace"
+          },
+          "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/8d0f9400-d2e5-4ca5-a173-9946ba5c61eb?crop=0px,40px,674px,674px&resize=480,480&ssl=1",
+          "imageAlt": "TRACE singing into a microphone, in black and white"
+        },
+        {
+          "slug": "flamboozle",
+          "name": "Trevor Traynor: Flamboozle",
+          "url": "https://www.trevortraynor.com/flamboozlefilm",
+          "discipline": "Short film, premiering 2027",
+          "bio": "Flamboozle is a 17-minute dark comedy, and the first screenplay by photographer and director Trevor Traynor. Deep in the Adirondacks, two eccentric brothers drift through their small town like local legends while Kitty, the sharp-witted clerk at the trading post, dreams of getting out. Then their estranged father comes back, and old family tensions come up with him. The cast includes Cory Loykasek, Marcella Arguello, and Frankie Quiñones.",
+          "backed": "One of the film’s two executive producers, alongside David Bernstein.",
+          "source": "https://www.filmindependent.org/sponsored-projects/flamboozle/",
+          "links": {
+            "Website": "https://www.trevortraynor.com/flamboozlefilm",
+            "Film Independent": "https://www.filmindependent.org/sponsored-projects/flamboozle/",
+            "Instagram": "https://www.instagram.com/flamboozlefilm/",
+            "X": "https://x.com/flamboozlefilm"
+          },
+          "imageUrl": "https://i0.wp.com/www.filmindependent.org/wp-content/uploads/2025/02/Flamboozle_ProjectImage.jpg?crop=110px,0px,630px,630px&resize=480,480&ssl=1",
+          "imageAlt": "Flamboozle artwork: a small figure falling through a dark, rippling sky above clouds"
+        },
+        {
+          "slug": "ben-stvdio",
+          "name": "Ben STVDIO",
           "role": "Executive Producer",
           "work": null,
           "discipline": null,
@@ -879,6 +922,48 @@
       "name": "Raven Trammell",
       "role": "Executive Producer",
       "work": "Culture Shift",
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "alex-purdy",
+      "name": "Alex Purdy",
+      "role": "Executive Producer",
+      "work": "Pre-Season",
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "heno-mad-keys",
+      "name": "Heno. & Mad Keys",
+      "role": "Executive Producer",
+      "work": "Healing Out Loud EPs",
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "supersigil",
+      "name": "Supersigil",
+      "role": "Executive Producer",
+      "work": "Specters",
       "discipline": null,
       "base": null,
       "bio": null,
