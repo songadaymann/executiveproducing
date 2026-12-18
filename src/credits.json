@@ -274,6 +274,20 @@
           },
           "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/8d0f9400-d2e5-4ca5-a173-9946ba5c61eb?crop=0px,40px,674px,674px&resize=480,480&ssl=1",
           "imageAlt": "TRACE singing into a microphone, in black and white"
+        },
+        {
+          "slug": "trevor-traynor",
+          "name": "Trevor Traynor",
+          "role": "Executive Producer",
+          "work": null,
+          "discipline": null,
+          "base": null,
+          "bio": null,
+          "backed": null,
+          "source": null,
+          "links": {},
+          "embed": null,
+          "image": null
         }
       ]
     }
@@ -831,6 +845,48 @@
       },
       "image": "artists/duo-do.webp",
       "imageAlt": "Clementine Esquivel and Santiago Reos of Dúo Dø"
+    },
+    {
+      "slug": "andy-compton",
+      "name": "Andy Compton",
+      "role": "Executive Producer",
+      "work": "The Rurals",
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "jamal",
+      "name": "Jamal",
+      "role": "Executive Producer",
+      "work": "Helmet City",
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
+    },
+    {
+      "slug": "raven-trammell",
+      "name": "Raven Trammell",
+      "role": "Executive Producer",
+      "work": "Culture Shift",
+      "discipline": null,
+      "base": null,
+      "bio": null,
+      "backed": null,
+      "source": null,
+      "links": {},
+      "embed": null,
+      "image": null
     }
   ],
   "interviews": [
