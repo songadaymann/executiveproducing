@@ -825,14 +825,27 @@
       "name": "Domino",
       "role": "Executive Producer",
       "work": "Traumatica",
-      "discipline": null,
-      "base": null,
-      "bio": null,
-      "backed": null,
+      "discipline": "Hip-hop artist, poet, director",
+      "base": "Portland, Oregon",
+      "bio": "Domino is a hip-hop artist, poet, and director who has worked independently for 15 years, touring and releasing music without a label. In October 2025 he suffered a traumatic brain injury that left him unable to work or look at a screen for months. Traumatica, released in July 2026, is the album he made while recovering: ten tracks that follow the story in order, from the night it happened to finding his way back to himself. It’s the first of four albums planned for what he calls the Legacy Era.",
+      "backed": "Supported Traumatica in 2026, after helping make an earlier Domino music video possible.",
       "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "links": {
+        "Website": "https://www.whoisdomino.com/",
+        "GoFundMe": "https://www.gofundme.com/f/support-dominos-brain-injury-recovery",
+        "Instagram": "https://www.instagram.com/whoisdomino/",
+        "X": "https://x.com/whois_domino",
+        "SoundCloud": "https://soundcloud.com/whoisdomino",
+        "TikTok": "https://www.tiktok.com/@whois_domino",
+        "YouTube": "https://www.youtube.com/@whois_domino"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/5yryUV0bcR0As0OHkEz8vd",
+        "title": "Domino on Spotify"
+      },
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb975be323718fefd116a7e4dd",
+      "imageAlt": "Domino in a dark suit, his face wrapped in white bandages, in black and white"
     },
     {
       "slug": "andres-botero",
