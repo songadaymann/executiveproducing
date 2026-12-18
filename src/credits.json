@@ -276,32 +276,6 @@
           "imageAlt": "TRACE singing into a microphone, in black and white"
         },
         {
-          "slug": "trace-get-well",
-          "name": "TRACE: Get Well",
-          "url": "https://www.prospect.art/artists/trace",
-          "discipline": "Feature film, in development",
-          "base": "Los Angeles",
-          "bio": "Get Well is a feature film that Trace Le, who releases music as TRACE, co-wrote with Hannah Leder. Trace is a Vietnamese American musician, writer, and director whose work explores grief, longing, legacy, and family with humor and curiosity.",
-          "links": {
-            "Prospect": "https://www.prospect.art/artists/trace"
-          },
-          "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/8d0f9400-d2e5-4ca5-a173-9946ba5c61eb?crop=0px,40px,674px,674px&resize=480,480&ssl=1",
-          "imageAlt": "TRACE singing into a microphone, in black and white"
-        },
-        {
-          "slug": "trace-no-more-sad-songs",
-          "name": "TRACE: No More Sad Songs",
-          "url": "https://www.prospect.art/artists/trace",
-          "discipline": "Short film",
-          "base": "Los Angeles",
-          "bio": "No More Sad Songs is Trace Le’s debut as a director: a short film inspired by her relationship with her mother, Carol Kim, a famous Vietnamese singer. Trace releases music as TRACE and works across song and film.",
-          "links": {
-            "Prospect": "https://www.prospect.art/artists/trace"
-          },
-          "imageUrl": "https://i0.wp.com/fabulous-firefly-477.convex.cloud/api/storage/8d0f9400-d2e5-4ca5-a173-9946ba5c61eb?crop=0px,40px,674px,674px&resize=480,480&ssl=1",
-          "imageAlt": "TRACE singing into a microphone, in black and white"
-        },
-        {
           "slug": "flamboozle",
           "name": "Trevor Traynor: Flamboozle",
           "url": "https://www.trevortraynor.com/flamboozlefilm",
@@ -978,14 +952,24 @@
       "name": "Ollella",
       "role": "Executive Producer",
       "work": "Antifragile",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "discipline": "Indie-folk singer, cellist",
+      "base": "Seattle",
+      "bio": "Ollella (oh-lel-uh) is Ellie Barber, a Seattle indie-folk artist who sang before she could talk and has trained as a classical cellist since she was nine. She pairs cello and live looping with her own voice, for a sound that’s organic with a little edge. She has performed at the NPR Tiny Desk, had music featured in film and TV, and often collaborates with other artists. Antifragile is out now.",
       "backed": null,
       "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "links": {
+        "Website": "https://www.ollellamusic.com/",
+        "Instagram": "https://www.instagram.com/ollellamusic/",
+        "TikTok": "https://www.tiktok.com/@ollellamusic",
+        "YouTube": "https://www.youtube.com/channel/UCwR5druhQPHciJntnoaDznA"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/3YNR12AqEXI45S6sgRrZrI",
+        "title": "Ollella on Spotify"
+      },
+      "imageUrl": "https://i0.wp.com/images.squarespace-cdn.com/content/v1/6740c08654b1b0491a695333/187f996d-eda2-4829-aa31-f6e2fa77e52f/Ellie_MA_0794.jpg?crop=680px,690px,1250px,1250px&resize=480,480&ssl=1",
+      "imageAlt": "Ollella in a denim shirt, leaning on a cello in front of white curtains"
     }
   ],
   "interviews": [
