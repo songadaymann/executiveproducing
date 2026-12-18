@@ -635,29 +635,44 @@
       "slug": "jon-waltz",
       "name": "Jon Waltz",
       "role": "Executive Producer",
-      "work": null,
-      "discipline": null,
-      "base": null,
-      "bio": null,
-      "backed": null,
+      "work": "Algae",
+      "discipline": "Musician, software maker",
+      "base": "Memphis",
+      "bio": "Jon Waltz is a Memphis musician who broke out as a teenager with “Bang” and his debut EP, Alyss, and went on to release Monochrome and My Golden Horse. He got into coding during the pandemic, and in 2025 he started Algae, a design-led R&D studio that makes “capsules”: small, carefully made tools and experiments for creative people. Algae also builds websites and software for music and culture businesses, including the artist distribution company Dream All Day. Algae Ecosystem Vol. 1, the first artist zine on the Network Archives label, came out in March 2026.",
+      "backed": "Executive producer of Algae Ecosystem Vol. 1.",
       "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "links": {
+        "Website": "https://algae.works/",
+        "Metalabel": "https://networkarchives.metalabel.com/algae_ecosystem_001?variantId=1",
+        "Instagram": "https://www.instagram.com/jonwaltz/",
+        "X": "https://x.com/JonWaltz",
+        "Bandcamp": "https://jonwaltz.bandcamp.com/",
+        "Substack": "https://algaeworks.substack.com/"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/0fykVRaVSsAkxDFfLoCd1J",
+        "title": "Jon Waltz on Spotify"
+      },
+      "imageUrl": "https://metalabel.imgix.net/QmbEAKLju4jQDMcNJ5XgEf5CqtUtKg7ggnLqSekyPZRnLm?rect=524,540,460,460&w=480&h=480&fm=jpg",
+      "imageAlt": "Black-and-white portrait of Jon Waltz sitting on a grassy hillside"
     },
     {
       "slug": "mary-maguire",
       "name": "Mary Maguire",
       "role": "Executive Producer",
       "work": "Nothing Novel",
-      "discipline": null,
+      "discipline": "Artist, writer, host",
       "base": null,
-      "bio": null,
+      "bio": "Mary Maguire is an artist and writer who came to creative work from finance and venture capital. Since 2023, Mary has hosted creative residency houses that bring artists, founders, and builders together under one roof, in Brooklyn, upstate New York, Los Angeles, Atlanta, and Detroit. Nothing Novel is Mary’s home for that work: a newsletter of essays, event stories, sketches, and photographs, along with Time Works, a coming-of-age project stitched onto a single T-shirt.",
       "backed": null,
       "source": null,
-      "links": {},
+      "links": {
+        "Substack": "https://substack.com/@maryswork"
+      },
       "embed": null,
-      "image": null
+      "imageUrl": "https://substackcdn.com/image/fetch/w_480,h_480,c_fill,f_jpg,q_auto:good/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5718a59e-351a-4b24-abcf-3ef143bbcc2c_399x399.jpeg",
+      "imageAlt": "Mary Maguire from behind, dark hair pinned up with a silver hair stick"
     },
     {
       "slug": "dutchyyy",
