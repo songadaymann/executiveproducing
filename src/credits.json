@@ -578,7 +578,7 @@
       "role": "Executive Producer",
       "work": "Project Phäros",
       "discipline": "Artist, producer, creative director",
-      "base": "Charleston, SC",
+      "base": "Charlotte, NC",
       "bio": "Matt Monday is a hip-hop artist, producer, and creative director who builds worlds out of music, anime, and live events. He founded Project Phäros, an anime-inspired art collection and story world illustrated by PSSYPPL, with Black Dave as co-creative director. Its characters descend from a tribe that wields black light, and the art draws on hip-hop, streetwear, sneakers, and gaming.",
       "backed": null,
       "source": null,
@@ -680,14 +680,27 @@
       "name": "Dutchyyy",
       "role": "Executive Producer",
       "work": "Mint Body of Work",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "discipline": "Producer, emcee",
+      "base": "From Tampa, Florida",
+      "bio": "Dutchyyy, also known as Dutchmassive, is a producer and emcee from Tampa who calls himself a “sample mangler” and “beat hoarder.” He’s been on vinyl since 1998, when he debuted with the group Equilibrium while still in high school, and his first solo album, Junk Planet, followed in 2004. After years in the Los Angeles beat scene, he spent a year making music on a nature preserve in upstate New York, where he created the instrumental albums Chill Gawd, Chill and The Uproot. Most of his catalog lives on Bandcamp rather than streaming services.",
       "backed": null,
       "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "links": {
+        "In Process": "https://www.inprocess.world/0x26ef03a20aaeda8aafcee4e146dc6b328195947c",
+        "Instagram": "https://www.instagram.com/peacepeacegawd/",
+        "X": "https://x.com/PeacePeaceGawd",
+        "Bandcamp": "https://dutchmassive.bandcamp.com/",
+        "Subvert": "https://www.subvert.fm/dutchyyy",
+        "SoundCloud": "https://soundcloud.com/dutchmassive",
+        "YouTube": "https://www.youtube.com/c/peacepeacegawd"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/5RUy3e0zVDPXCvJCA3TUXi",
+        "title": "Dutchyyy on Spotify"
+      },
+      "imageUrl": "https://f4.bcbits.com/img/0038437683_10.jpg",
+      "imageAlt": "Dutchyyy’s artwork: a high-contrast face with closed eyes against a starry black and coral background"
     },
     {
       "slug": "sassyblack",
