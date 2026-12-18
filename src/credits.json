@@ -59,7 +59,7 @@
           "imageAlt": "Music Nerd logo: MUSIC NERD in black and white on pink",
           "discipline": "Artist profiles and research tools",
           "bio": "Music Nerd brings an artist’s music, links, and stories together in one place, on the idea that there’s more to an artist than a song. Fans find official links and updates, artists claim their profiles and add their own lore, and builders get an API of artist data. Pete Rango, a producer and engineer, builds its research tools and website.",
-          "backed": "Started Music Nerd in 2013 with Carl Tydingco, a fellow RealNetworks alum. The two of them now work with around thirty artists through it.",
+          "backed": "Co-founded Music Nerd with Carl Tydingco, a fellow RealNetworks alum. The two of them now work with around thirty artists through it.",
           "source": null,
           "links": {
             "Website": "https://musicnerd.net",
@@ -93,7 +93,7 @@
           "imageAlt": "Subvert logo: a wireframe globe on a green wave pattern",
           "discipline": "Music marketplace co-op",
           "bio": "Subvert is a music marketplace owned by its community. It’s a cooperative: artists, labels, and supporters are all co-owners with one vote each, and artists and labels keep 100% of what they earn there.",
-          "backed": null,
+          "backed": "A founding member of the co-op since March 2025.",
           "source": null,
           "links": {
             "Website": "https://subvert.fm"
@@ -107,7 +107,7 @@
           "imageAlt": "Turntable logo on a dark background",
           "discipline": "Music app",
           "bio": "Turntable describes itself as a music organization tool and social curation space. Amaya Lim, a San Francisco musician, developer, and music writer, is building it. For now there’s a waitlist.",
-          "backed": null,
+          "backed": "An advisor to Turntable and a mentor to Amaya.",
           "source": null,
           "links": {
             "Website": "https://turntable.fyi",
@@ -137,7 +137,7 @@
           "imageAlt": "Prospect logo: a serif P with a period",
           "discipline": "Patronage program",
           "bio": "Prospect calls itself patronage for the modern age: individual patrons fund creative projects in increments of $100, $500, or $1,000, with no expectation of a financial return. It’s a program of the nonprofit Dialect Foundation, so the gifts are tax-deductible, and it takes on music, art, film, theater, and research.",
-          "backed": null,
+          "backed": "Funded Prospect’s patronage pilot and seeded its matching fund for artists.",
           "source": null,
           "links": {
             "Website": "https://prospect.art"
@@ -182,7 +182,7 @@
           "discipline": "Youth orchestras",
           "base": null,
           "bio": "Boston Youth Symphony Orchestras has trained young musicians since 1958. Each year it auditions about 850 students from across New England, ages 5 to 18, for a family of full orchestras, string-training groups, and chamber ensembles. Its flagship, the Boston Youth Symphony, stages an opera every season with professional soloists, and its Intensive Community Program brings serious music training to kids across the city.",
-          "backed": null,
+          "backed": "A BYSO alum who now serves on its Development Committee.",
           "source": null,
           "links": {
             "Website": "https://www.bysoweb.org"
@@ -195,7 +195,7 @@
           "discipline": "Nonprofit accelerator",
           "base": null,
           "bio": "Independently Yours is a nonprofit accelerator that trains independent musicians on the business side of their careers.",
-          "backed": null,
+          "backed": "Executive producer of Independently Yours, and a founding member of its Advisory Council.",
           "source": null,
           "links": {
             "Website": "https://iymusic.org"
@@ -212,7 +212,7 @@
           "url": "https://wicketdocumentary.com",
           "discipline": "Feature documentary, directed by Lily Plotkin",
           "bio": "WICKET follows Gabriel “Wicket” Jaochico, who started breaking in San Francisco in 1991, joined the Renegade Rockers, and became famous for power moves fused with East Coast footwork. He has choreographed for Usher, Will Smith, and Christina Aguilera, and now teaches breaking at Texas State. Directed by Lily Plotkin, the film covers his life in dance and his decision to come out at 41; it won Frameline’s Audience Award for Best Documentary.",
-          "backed": "Thanked by Wicket, by name, as the film headed to its Austin screening in September 2026.",
+          "backed": "A patron of Wicket and of the film, including its 2026 screenings. Wicket thanked him by name as it headed to Austin that September.",
           "source": "https://www.instagram.com/bboywicket/p/Db8Qd2vka-A/",
           "links": {
             "Website": "https://wicketdocumentary.com",
@@ -228,7 +228,7 @@
           "url": "https://newwavedocumentary.com",
           "discipline": "Feature documentary, directed by Elizabeth Ai",
           "bio": "New Wave, a film by Elizabeth Ai, follows the Vietnamese new wave music scene of the 1980s and the lasting mark of war and displacement on the Vietnamese diaspora. It premiered in competition at the 2024 Tribeca Festival, where Ai earned a special jury mention for new documentary directors, and won the Grand Jury Award for Best Feature Film at Viet Film Fest. It’s streaming on the Criterion Channel.",
-          "backed": "One of the film’s executive producers. Music Nerd is credited too, under “In association with.”",
+          "backed": "One of the film’s executive producers. Music Nerd is credited too, under “In association with.” He now supports The Post Gen, the studio Ai has grown out of the film.",
           "source": "https://newwavedocumentary.com/about",
           "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/2e/db/ef2edb3e-6289-3086-7608-883ba134a187/764656128975_cover.jpg/480x480bb.jpg",
           "imageAlt": "Cover of the New Wave score album: a woman in white with big dark hair on a purple background, NEW WAVE in pink down a red border",
@@ -269,6 +269,7 @@
           "discipline": "Feature documentary, in development",
           "base": "Los Angeles",
           "bio": "Trace Le is a Vietnamese American musician, writer, and director. Releasing music as TRACE, she has passed 84 million streams, with songs on The Morning Show, XO Kitty, and We Were Liars, and she wrote original music for New Wave. I Need To Talk To You, her first feature documentary, is a portrait of her mother, Carol Kim, a Vietnamese singer whose career spans 60 years. It mixes interviews, archival footage, live performance, and staged scenes, and follows a mother and daughter chasing the American Dream while learning to run toward each other.",
+          "backed": "Has supported Trace’s filmmaking since 2022. On this film he helps with funding, fundraising advice, and introductions to other patrons.",
           "links": {
             "Prospect": "https://www.prospect.art/artists/trace"
           },
@@ -353,7 +354,7 @@
       "discipline": "Songwriter, game maker",
       "base": "Connecticut",
       "bio": "Jonathan Mann has written and recorded a song every day since January 1, 2009, which earned him a Guinness World Record. He also makes games, including WAMP (We All Make A Platformer), where everyone builds a room and then plays everyone else’s. He made this website.",
-      "backed": "Executive producer of Song A Day Studio, as its site credits him. C.Y. is also a friend and mentor.",
+      "backed": "Executive producer of Song a Day Labs. C.Y. is also a friend and mentor.",
       "source": "https://songaday.studio",
       "links": {
         "Song A Day Studio": "https://songaday.studio/#donate",
@@ -378,7 +379,7 @@
       "discipline": "Producer, songwriter, director",
       "base": "Los Angeles",
       "bio": "TK (Michael Akinlosotu) is a producer, songwriter, and engineer with writing and co-production credits on Ye’s 2026 album Bully. His own work lives inside DARKSIDE, a music, film, and performance universe that includes his PERFECT EP and Villain Origin Stories, a long-form interview show he hosts, directs, edits, and scores.",
-      "backed": "Executive-produces Villain Origin Stories, and sat in the guest chair himself for episode 3.",
+      "backed": "Has supported TK’s work since 2024, including DARKSIDE. He executive-produces Villain Origin Stories, and sat in the guest chair himself for episode 3.",
       "source": "https://podcasts.apple.com/us/podcast/villain-origin-stories-musical-upbringing-mit-big-tech/id6797775654?i=1000785304198",
       "links": {
         "DARKSIDE": "https://www.darkside.love",
@@ -402,7 +403,7 @@
       "discipline": "Singer-songwriter",
       "base": "Los Angeles, from Bainbridge Island, WA",
       "bio": "Rae Isla grew up on Bainbridge Island playing classical cello, went to Berklee on a vocal scholarship, and now writes folk, indie rock, and alt-country in Los Angeles. She calls herself a modern-day traveling bard. Her albums are Another Life (2021) and New Frontier (2024), recorded in Mexico City, and she sang the title song for the film Ezra.",
-      "backed": "Has been her executive producer for about three years, across her records, videos, and live shows. He’s also on the supporter list for New Frontier.",
+      "backed": "Has been her executive producer since 2023, across her records, videos, and live shows. He’s also on the supporter list for New Frontier.",
       "source": "https://raeisla.bandcamp.com/album/new-frontier",
       "links": {
         "Website": "https://raeisla.com/",
@@ -425,6 +426,7 @@
       "work": "Boreta: New Era",
       "discipline": "Electronic musician and producer",
       "bio": "Justin Boreta co-founded The Glitch Mob in 2006. He makes ambient music as Superposition and released his solo debut, Hear the Listener, in 2025. Boreta: New Era is a public cultural project to create, document, and share journey-based electronic music and the live and visual world around it. It pairs established and emerging artists, with finished recordings, a documented process, and live or filmed performances for the public, plus workshops and open sessions where they fit. Fridays at The Park receives and stewards gifts to the project.",
+      "backed": "An executive producer of New Era, and a sounding board for Boreta as the project took shape.",
       "links": {
         "Website": "https://boreta.net/about/",
         "Instagram": "https://www.instagram.com/boreta",
@@ -449,7 +451,7 @@
       "discipline": "Singer, rapper, writer, director",
       "base": "Los Angeles",
       "bio": "Iman Europe is an independent Los Angeles artist and writer who mixes R&B, soul, hip-hop, jazz, and electronic music. Songs from her album Nami landed on HBO’s Insecure and Netflix’s Nappily Ever After. Chrysalis (2025), made with producer Kaelin Ellis, is the middle chapter of a trilogy, and its song “ego death” became a short film she co-directed with Elyse Thoms.",
-      "backed": "Executive-produced the “ego death” short film and song (July 2026), which passed a million views in two days.",
+      "backed": "The first patron of Chrysalis and its executive producer. He also executive-produced the “ego death” short film (July 2026), which passed a million views in two days.",
       "source": "https://beattrotterz.com/2026/07/24/iman-europe-ego-death-the-official-short-film/",
       "links": {
         "Website": "https://www.ingle.haus/",
@@ -492,7 +494,7 @@
       "discipline": "Photographer",
       "base": "Los Angeles",
       "bio": "Trevor M. Banta spent three months driving 12,000 miles across the United States on film, photographing skateparks and cemeteries, then carried the series through seven European countries. The places tie back to his own life as well as new ones, and the work became a meditation on mortality. He is now writing Skate Or Die, his first book.",
-      "backed": "Thanked, along with Fridays at the Park, for backing the trip and the book, due fall 2026.",
+      "backed": "Supports Trevor’s work across books, film, and travel. Trevor thanked him, along with Fridays at the Park, for backing the trip and the book.",
       "source": "https://www.instagram.com/errorgardener/p/DYqjph1mLbg/",
       "links": {
         "Instagram": "https://www.instagram.com/errorgardener/"
@@ -509,7 +511,7 @@
       "discipline": "Recording collective and nonprofit",
       "base": "Los Angeles",
       "bio": "The Park is a circle of musician friends who write, record, mix, master, and release a new song every Friday, with a rotating cast that has included guitarist and skater Ray Barbee. They’ve put out three seasons of those songs as Fridays at the Park. As a nonprofit it also fiscally sponsors other artists, so gifts to them are tax-deductible.",
-      "backed": null,
+      "backed": "Funded the work of setting The Park up as a nonprofit. Its 501(c)(3) status was approved in May 2026.",
       "source": null,
       "links": {
         "Website": "https://thepark.wtf/",
@@ -556,7 +558,7 @@
       "discipline": "Rapper, producer, DJ, manga writer",
       "base": "Charleston, SC",
       "bio": "Black Dave (Dave Curry) grew up in Charleston playing bass in punk and hardcore bands before he started producing and rapping. His music runs trap, nu-metal, and punk through anime, sneaker, and streetwear culture. In 2025, as Black Dave MK2, he made an album in 45 days whose title is an entire anime premise about piloting a Gundam. Now he’s writing Yung Swordsman, an original manga that crosses the form with American streetwear and hip-hop. It’s set in a five-story building where every floor is its own story, from a murder mystery to a fight, inside a bigger one that opens up at the top.",
-      "backed": "One of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd. C.Y. is also on the supporter list for the 2025 album.",
+      "backed": "A patron of Dave’s work since 2023, now supporting Yung Swordsman. He’s also on the supporter list for the 2025 album.",
       "source": "https://blackdavemk2.bandcamp.com/album/that-time-i-found-an-abandoned-mech-and-it-turned-out-to-be-a-gundam-and-i-became-the-greatest-pilot-in-the-universe",
       "links": {
         "Website": "https://blackdave.xyz/",
@@ -580,7 +582,7 @@
       "discipline": "Artist, producer, creative director",
       "base": "Charlotte, NC",
       "bio": "Matt Monday is a hip-hop artist, producer, and creative director who builds worlds out of music, anime, and live events. He founded Project Phäros, an anime-inspired art collection and story world illustrated by PSSYPPL, with Black Dave as co-creative director. Its characters descend from a tribe that wields black light, and the art draws on hip-hop, streetwear, sneakers, and gaming.",
-      "backed": null,
+      "backed": "A patron of Project Phäros since 2025, supporting the manga and its animated trailer.",
       "source": null,
       "links": {
         "Project Phäros": "https://x.com/projpharos",
@@ -599,7 +601,7 @@
       "discipline": "Musician",
       "base": "Vancouver",
       "bio": "Forrest Mortifee leads The Ascension Service, a secular musical congregation that began in 2025: gatherings built around singing together, love, and the person you’re becoming.",
-      "backed": "One of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd.",
+      "backed": "A patron of The Ascension Service, who has supported Forrest’s projects since 2023. Forrest is also one of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd.",
       "source": "https://musicnerds.substack.com/p/music-nerd-platform-update-cb9",
       "links": {
         "The Ascension Service": "https://www.ascensionservice.org",
@@ -617,6 +619,7 @@
       "discipline": "Musician, filmmaker, lab rat",
       "base": "Los Angeles, by way of Atlanta",
       "bio": "Jamee Cornelia is a multidisciplinary artist and the founder of Science Fair Co. Her work runs from installations and “dopamine decor” to music and film, and she keeps finding new ideas to test while researching the history of art and experience. Her latest project, Beaker Boi, is Science Fair’s first art toy: a reminder to stay curious, experiment freely, and use art to express yourself. She’s taking it to conventions, vendor markets, pop-ups, and collaborations.",
+      "backed": "Has supported Jamee’s work since 2024, including Science Fair and Beaker Boi.",
       "links": {
         "Prospect": "https://www.prospect.art/artists/jamee-cornelia/beaker-boi",
         "Instagram": "https://www.instagram.com/jameecornelia/",
@@ -684,7 +687,7 @@
       "discipline": "Artist, writer, host",
       "base": "Los Angeles",
       "bio": "Mary Maguire is an artist and writer who came to creative work from finance and venture capital. Since 2023, Mary has hosted creative residency houses that bring artists, founders, and builders together under one roof, in Brooklyn, upstate New York, Los Angeles, Atlanta, and Detroit. Nothing Novel is Mary’s home for that work: a newsletter of essays, event stories, sketches, and photographs, along with Time Works, a coming-of-age project stitched onto a single T-shirt.",
-      "backed": null,
+      "backed": "Has supported Mary’s work since 2024, first through his Cultural Architect Experiment and now through Nothing Novel.",
       "source": null,
       "links": {
         "Substack": "https://substack.com/@maryswork"
@@ -701,7 +704,7 @@
       "discipline": "Producer, emcee",
       "base": "From Tampa, Florida",
       "bio": "Dutchyyy, also known as Dutchmassive, is a producer and emcee from Tampa who calls himself a “sample mangler” and “beat hoarder.” He’s been on vinyl since 1998, when he debuted with the group Equilibrium while still in high school, and his first solo album, Junk Planet, followed in 2004. After years in the Los Angeles beat scene, he spent a year making music on a nature preserve in upstate New York, where he created the instrumental albums Chill Gawd, Chill and The Uproot. Most of his catalog lives on Bandcamp rather than streaming services.",
-      "backed": null,
+      "backed": "A patron since 2023, supporting new music and the work of releasing it onchain.",
       "source": null,
       "links": {
         "In Process": "https://www.inprocess.world/0x26ef03a20aaeda8aafcee4e146dc6b328195947c",
@@ -742,7 +745,7 @@
       "discipline": "Storytelling, music, sound design",
       "base": "Los Angeles",
       "bio": "Claire Mirran is a multidisciplinary artist exploring identity, sovereignty, and the line between the seen and unseen worlds. Born in the U.S. and raised across Africa and the Middle East, she spent years in technology and creative business, and co-founded a creative venture studio that grew a science-fiction universe through music, storytelling, and immersive experiences. Now she’s making her own work across film, music, and writing, starting with ARRIVAL and its live project, Gnosis.",
-      "backed": null,
+      "backed": "An early patron of ARRIVAL, who supported its first season.",
       "source": null,
       "links": {
         "Prospect": "https://www.prospect.art/artists/claire-mirran",
@@ -762,7 +765,7 @@
       "discipline": "Alt-rock band",
       "base": "Seattle",
       "bio": "King Youngblood is a Seattle alt-rock band led by frontman Cameron Lavi-Jones, who started it when he was 11. Their album AFROTHUNDA II mixes alt-rock with Afropunk energy and doubles as the soundtrack to a graphic novel and audiobook about the band as rock-and-roll superheroes. Lavi-Jones also co-founded Black & Loud Fest, which grew from a free show in a Seattle parking lot into a festival for Black alternative artists in Seattle, Portland, and New Orleans.",
-      "backed": null,
+      "backed": "Has supported the band since 2023, including its touring.",
       "source": null,
       "links": {
         "Website": "https://www.kingyoungblood.com/",
@@ -788,7 +791,7 @@
       "discipline": "Reggaeton artist, producer",
       "base": "From Caguas, Puerto Rico",
       "bio": "For years he recorded as Xcelencia, blending reggaeton with electronic music, hip-hop, and Latin pop and running his career like a product studio, down to building his own tools for fans. His 2016 album Enigma won an Independent Music Award. As LA EQUIS he released El Niño Maravilla in February 2026, with an interactive world of its own at maravilla.city.",
-      "backed": "One of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd.",
+      "backed": "Has supported the El Niño series since 2024. LA EQUIS is also one of the roughly thirty artists C.Y. and Carl Tydingco work with through Music Nerd.",
       "source": "https://musicnerds.substack.com/p/music-nerd-platform-update-cb9",
       "links": {
         "El Niño Maravilla": "https://maravilla.city",
@@ -840,7 +843,7 @@
       "discipline": "Hip-hop producer, pianist",
       "base": "Philadelphia",
       "bio": "Yuri Rybak is a hip-hop producer and pianist best known for co-producing Lil Dicky’s double-platinum “Molly” with Streetrunner. He produced YC the Cynic’s EP Good Morning, Midnight, made the instrumental album Future Movements for Earth People, and released One Day It May Matter with Darko the Super in 2022.",
-      "backed": null,
+      "backed": "A patron of Yuri’s wider practice since 2024: In Public, The Ascension Service with Forrest Mortifee, and the experimental music tools he builds.",
       "source": null,
       "links": {
         "Website": "https://yuri.biz/",
@@ -960,7 +963,7 @@
       "discipline": "Rapper, producer",
       "base": "From Takoma Park, Maryland",
       "bio": "Heno. is a first-generation Ethiopian and Eritrean artist and producer from Takoma Park, Maryland, who tells stories about identity and community through music and film. He has worked with Oddisee, Mick Jenkins, JPEGMAFIA, Elujay, and Chaz Bear of Toro y Moi. C.Y. executive produced Healing Out Loud, Heno.’s 2025 project with the producer Mad Keys. Since then, Heno. has released two volumes of Now That’s What I Call Heno., the second in November 2026, and From Takoma With Love, an album with Oddisee.",
-      "backed": null,
+      "backed": "Executive producer of Healing Out Loud with Heno. and Mad Keys, and a patron of the Now That’s What I Call Heno. series.",
       "source": null,
       "links": {
         "Website": "https://mynameisheno.xyz/",
@@ -1011,7 +1014,7 @@
       "discipline": "Indie-folk singer, cellist",
       "base": "Seattle",
       "bio": "Ollella (oh-lel-uh) is Ellie Barber, a Seattle indie-folk artist who sang before she could talk and has trained as a classical cellist since she was nine. She pairs cello and live looping with her own voice, for a sound that’s organic with a little edge. She has performed at the NPR Tiny Desk, had music featured in film and TV, and often collaborates with other artists. Antifragile is out now.",
-      "backed": null,
+      "backed": "Executive-produced Antifragile, her second album, released in March 2025.",
       "source": null,
       "links": {
         "Website": "https://www.ollellamusic.com/",
