@@ -923,15 +923,25 @@
       "slug": "supersigil",
       "name": "Supersigil",
       "role": "Executive Producer",
-      "work": "Specters",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "work": "Spectres",
+      "discipline": "Experimental electronic music",
+      "base": "Kraków",
+      "bio": "Supersigil is the “digital shadow” of Alex Roth, a composer, guitarist, and producer who was born in Detroit, raised in London, and now lives in Kraków. He started making experimental electronic music under the name around 2017. Spectres, the debut Supersigil album, came out in 2024. Its 13 tracks are each named after a Jungian archetype, such as Mother, Child, and Shadow, and Roth paired them with artwork he made using AI trained on crowd-sourced images. Outside Supersigil, he leads the trio Cut The Sky and the networked ensemble MultiTraction Orchestra, and the London Symphony Orchestra has recorded his compositions.",
       "backed": null,
       "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "links": {
+        "Website": "https://alexrothmusic.com/arm/bands.asp?Project=Supersigil&title=Supersigil",
+        "Alex Roth Music": "https://alexrothmusic.com/arm/index.asp",
+        "Instagram": "https://www.instagram.com/sprsgl/",
+        "X": "https://x.com/SPRSGL"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/2WTgydXIE2x4RzyUkRhIYN",
+        "title": "Supersigil on Spotify"
+      },
+      "imageUrl": "https://i0.wp.com/alexrothmusic.com/arm/images/Spectres_cover2.jpg?resize=480,480&ssl=1",
+      "imageAlt": "Cover of Spectres: thin white lines forming a sigil on a deep blue woven background"
     },
     {
       "slug": "ollella",
