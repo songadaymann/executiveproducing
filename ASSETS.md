@@ -62,7 +62,6 @@ Nothing is copied here or into the deployed site. If the owner takes an image do
 | LATASHÁ's and Black Dave's credits | Portraits from their Prospect pages, cropped square; the photographers are not recorded | `i0.wp.com` (Prospect's file storage) |
 | VÉRITÉ's credit | Spotify artist image; the photographer is not recorded | `i.scdn.co` (Spotify) |
 | Jahmel Reynolds's credit | Portrait from his Bio page, cropped square; the photographer is not recorded | `i0.wp.com` (byjah.art) |
-| Andy Compton's credit | Portrait from his Bandcamp page, cropped square; the photographer is not recorded | `i0.wp.com` (Bandcamp) |
 | Raven Trammell's credit | Portrait from Raven's Substack; the photographer is not recorded | `substackcdn.com` (Substack) |
 | Alex Purdy's credit | Spotify artist image; the photographer is not recorded | `i.scdn.co` (Spotify) |
 | TRACE, in Documentaries | Photo of TRACE singing, from her Prospect page, cropped square; the photographer is not recorded | `i0.wp.com` (Prospect's file storage) |
@@ -80,6 +79,12 @@ Jonathan Mann approved keeping these in the repo on December 14, 2026, as relaye
 | `src/photos/forrest-mortifee.jpg` | The Ascension Service on stage |
 | `src/photos/matt-monday.jpg` | Matt Monday in a studio |
 | `src/photos/trevor-m-banta.jpg` | Trevor M. Banta playing bass |
+
+Jonathan also approved Andy Compton's photo on December 27, 2026, as relayed by Jade, on the same terms. It is his Instagram profile photo (https://www.instagram.com/therurals/), 150px; the photographer is not recorded.
+
+| Path | What it is |
+| --- | --- |
+| `src/photos/andy-compton.jpg` | Andy Compton in sunglasses and a track jacket |
 
 ### Project logos
 

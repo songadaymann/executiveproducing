@@ -968,18 +968,20 @@
       "source": "https://therurals.bandcamp.com/album/the-rhythm-of-nature",
       "links": {
         "Peng!": "https://peng.bandcamp.com",
+        "Instagram": "https://www.instagram.com/therurals/",
         "X": "https://x.com/andycompton",
         "Bandcamp": "https://andycompton.bandcamp.com",
         "The Rurals": "https://therurals.bandcamp.com",
+        "YouTube": "https://www.youtube.com/therurals",
         "SoundCloud": "https://soundcloud.com/andycompton"
       },
       "embed": {
-        "type": "bandcamp",
-        "id": "album=2189553646",
-        "title": "The Rhythm of Nature, by The Rurals & Shamrock"
+        "type": "spotify",
+        "id": "artist/28IEW9jU77Z0K2KNZJZK1k",
+        "title": "The Rurals on Spotify"
       },
-      "imageUrl": "https://i0.wp.com/f4.bcbits.com/img/0031967765_10.jpg?resize=480,480&ssl=1",
-      "imageAlt": "Andy Compton in red mirrored sunglasses and wooden beads under a blue sky"
+      "imageUrl": "/photos/andy-compton.jpg",
+      "imageAlt": "Andy Compton in blue mirrored sunglasses and a navy track jacket outdoors"
     },
     {
       "slug": "jahmel-reynolds",
@@ -1012,6 +1014,7 @@
       "backed": "Supported Culture Shift, including its podcast, livestreams, and Creator OS, a tool that automates video post-production.",
       "source": "https://byraventrammell.substack.com/p/ive-been-building-let-me-reintroduce",
       "links": {
+        "Fractured Atlas": "https://fundraising.fracturedatlas.org/culture-shift",
         "Instagram": "https://www.instagram.com/cultureshiftxyz/",
         "Substack": "https://byraventrammell.substack.com",
         "YouTube": "https://www.youtube.com/@cultureshiftxyz"
