@@ -967,13 +967,13 @@
       "backed": "Executive produced the album “Shades of Green” in 2013, and the ongoing release of his unreleased archive.",
       "source": "https://therurals.bandcamp.com/album/the-rhythm-of-nature",
       "links": {
-        "Peng!": "https://peng.bandcamp.com",
+        "The Rurals": "https://therurals.bandcamp.com",
+        "Bandcamp": "https://andycompton.bandcamp.com",
+        "YouTube": "https://www.youtube.com/therurals",
+        "SoundCloud": "https://soundcloud.com/andycompton",
         "Instagram": "https://www.instagram.com/therurals/",
         "X": "https://x.com/andycompton",
-        "Bandcamp": "https://andycompton.bandcamp.com",
-        "The Rurals": "https://therurals.bandcamp.com",
-        "YouTube": "https://www.youtube.com/therurals",
-        "SoundCloud": "https://soundcloud.com/andycompton"
+        "Peng!": "https://peng.bandcamp.com"
       },
       "embed": {
         "type": "spotify",
@@ -1035,9 +1035,10 @@
       "source": "https://alexpurdymusic.com/",
       "links": {
         "Website": "https://alexpurdymusic.com",
-        "Instagram": "https://www.instagram.com/alexpurdymusic/",
+        "Instagram": "https://www.instagram.com/vivi.wilder",
+        "Substack": "https://substack.com/@viviwilder",
         "YouTube": "https://www.youtube.com/channel/UCWwu72U-iWsFF5oLvwlfU3A",
-        "TikTok": "https://www.tiktok.com/@alexpurdymusic"
+        "TikTok": "https://www.tiktok.com/@vivi.wilder"
       },
       "embed": {
         "type": "spotify",
