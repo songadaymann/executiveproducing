@@ -12,13 +12,6 @@
       "He co-founded Music Nerd with Carl Tydingco. As a patron, he funds albums, films, tours and books before they exist, and takes an executive producer credit. He backs more than three dozen independent creatives, including Latashá, Justin Boreta, Rae Isla, Sound of Fractures and Sleevenote.",
       "His pitch to people who built their capital outside the arts is to treat backing an artist like a luxury good worth buying."
     ],
-    "facts": [
-      ["Based in", "Seattle"],
-      ["Studied", "MIT"],
-      ["Built software at", "Apple, Microsoft, RealNetworks"],
-      ["Co-founded", "Music Nerd (2013), with Carl Tydingco"],
-      ["Off the clock", "Coffee, cheap old cars, and the Nürburgring"]
-    ],
     "links": {
       "Instagram": "https://www.instagram.com/cxy/",
       "X": "https://x.com/cxy",
@@ -438,6 +431,31 @@
         "title": "Boreta on Spotify"
       },
       "base": "New York"
+    },
+    {
+      "slug": "verite",
+      "name": "VÉRITÉ",
+      "role": "Executive Producer",
+      "work": "Is It a Dream???",
+      "discipline": "Singer, songwriter, producer",
+      "base": "Brooklyn",
+      "bio": "VÉRITÉ is Kelsey Byrne, who has built her alt-pop career independently, from two EPs written between shifts waiting tables to three albums and more than 350 million streams. In November 2026 she released “Flight,” made with producer Bronze Vases, and staged Is It a Dream???, a 12-hour live loop performance and sound installation in Brooklyn that took her songs apart and rebuilt them as the day went on. Her fourth album is due in 2027.",
+      "backed": "Founding patron of House of Paper, which presented Is It a Dream???",
+      "source": "https://atwoodmagazine.com/vrfl-verite-flight-song-review-music-interview/",
+      "links": {
+        "Website": "https://veriteofficial.com",
+        "House of Paper": "https://houseofpaper.music/",
+        "Instagram": "https://www.instagram.com/verite/",
+        "X": "https://x.com/verite",
+        "Substack": "https://verite.substack.com"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/1Fr6agZ6iSM5Ynn2k4C8sc",
+        "title": "VÉRITÉ on Spotify"
+      },
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebab4fd4b23be3d9756217d3d4",
+      "imageAlt": "VÉRITÉ lying on straw in a lace-trimmed dress, looking up at the camera"
     }
   ],
   "moreCredits": [
@@ -953,18 +971,24 @@
       "image": null
     },
     {
-      "slug": "jamal",
-      "name": "Jamal",
+      "slug": "jahmel-reynolds",
+      "name": "Jahmel Reynolds",
       "role": "Executive Producer",
       "work": "Helmet City",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "discipline": "Filmmaker, visual artist",
+      "base": "Los Angeles, from Brooklyn",
+      "bio": "Jahmel Reynolds, who works as Jah, is a filmmaker and visual artist who draws on sci-fi, graphic novels, anime, and hip-hop. He has made work with LATASHÁ, was among the first artists to release music videos in web3, and is a TIME Pieces artist for TIME magazine. Helmet City, his world of a future metropolis where everyone wears an advanced helmet, mixes traditional filmmaking with AI tools. Its short film, Mecha Gardens, tells the city’s origins through its poorest district, with music by Ross Munroe, Segnon, and LATASHÁ.",
       "backed": null,
-      "source": null,
-      "links": {},
+      "source": "https://www.byjah.art/bio",
+      "links": {
+        "Website": "https://www.byjah.art",
+        "Instagram": "https://www.instagram.com/artbyjah.eth",
+        "X": "https://x.com/ArtByJah",
+        "Mecha Gardens": "https://zora.co/collect/zora:0x060c75933bff1a6483539c5c287e47675b1aa41f/1"
+      },
       "embed": null,
-      "image": null
+      "imageUrl": "https://i0.wp.com/images.squarespace-cdn.com/content/v1/5ef50053f6d5340148480c37/dae52ef6-0e03-45db-ba9a-4ef66baae891/2022_VP_Latasha%CC%81Alcindor_FamilyPhotos_062222_0796.jpeg?resize=480,480&ssl=1",
+      "imageAlt": "Jahmel Reynolds in an orange cap and mint green hoodie, in front of white flowers"
     },
     {
       "slug": "raven-trammell",

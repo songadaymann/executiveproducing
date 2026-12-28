@@ -514,6 +514,16 @@ h1 {
 .entry summary:hover .entry-name, .entry:target .entry-name, .entry details[open] .entry-name { color: var(--accent); }
 .entry details[open] summary::after { transform: rotate(45deg); color: var(--accent); }
 .entry-plain { display: grid; row-gap: 4px; padding: 15px 0 14px; }
+/* The second tier stays folded behind its heading, so the page is a shorter scroll. */
+.second-tier > details > summary { list-style: none; padding: 12px 0; cursor: pointer; }
+.second-tier > details > summary::-webkit-details-marker { display: none; }
+.second-tier > details > summary h3 { margin: 0; }
+.second-tier > details[open] > summary { margin-bottom: clamp(6px, 1.2vw, 14px); }
+.second-tier > details > summary h3::after { margin-left: 0; }
+.second-tier > details > summary:hover h3 { color: var(--accent-bright); }
+/* The plus sits between the words and the right-hand rule. */
+.second-tier .fold { font: 300 24px/1 var(--sans); letter-spacing: 0; transition: transform 0.3s var(--ease); }
+.second-tier > details[open] .fold { transform: rotate(45deg); }
 .second-tier .entry-name { font-size: clamp(23px, 2.2vw, 28px); }
 
 /* The card a row opens has one column's width to work with, so it stacks: photo and label, then the story. */
@@ -534,12 +544,8 @@ h1 {
 /* ---------- About ---------- */
 
 .notes {
-  max-width: 1100px;
+  max-width: 720px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-  gap: clamp(36px, 6vw, 80px);
-  align-items: start;
 }
 .notes-text p { margin: 0 0 1.1em; font-size: 18px; line-height: 1.65; }
 .notes-text p:last-child { margin-bottom: 0; }
@@ -551,11 +557,6 @@ h1 {
   margin: 0.08em 0.1em 0 0;
   color: var(--accent);
 }
-
-.facts { position: sticky; top: calc(var(--bar-h) + 28px); margin: 0; display: grid; gap: 0; border-top: 1px solid var(--faint); }
-.facts div { display: grid; grid-template-columns: 9em 1fr; gap: 16px; padding: 15px 0; border-bottom: 1px solid var(--faint); }
-.facts dt { padding-top: 4px; }
-.facts dd { margin: 0; }
 
 /* ---------- Interviews ---------- */
 
@@ -696,9 +697,5 @@ main.end::after { content: none; }
   /* The two lists run on as one. */
   .entry-cols { grid-template-columns: 1fr; }
   .entries + .entries { border-top: 0; }
-
-  .notes { grid-template-columns: 1fr; }
-  .facts { position: static; }
-  .facts div { grid-template-columns: 1fr; gap: 2px; }
 }
 

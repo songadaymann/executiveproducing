@@ -57,6 +57,12 @@ const openFromHash = () => {
   const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
   const details = target?.querySelector(':scope > details');
   if (details) details.open = true;
+  // An artist inside the folded "More artists" list: unfold it, then go to them.
+  const fold = target?.parentElement?.closest('details');
+  if (fold && !fold.open) {
+    fold.open = true;
+    target.scrollIntoView({ behavior: 'instant' });
+  }
 };
 addEventListener('hashchange', openFromHash);
 openFromHash();

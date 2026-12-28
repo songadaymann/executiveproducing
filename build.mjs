@@ -162,7 +162,6 @@ const reels = (await Promise.all(data.interviews.map(async (r) => {
       </figure>`;
 }))).join('');
 
-const facts = cy.facts.map(([k, v]) => `<div><dt class="label">${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
 const notes = cy.notes.map((p) => `<p>${esc(p)}</p>`).join('\n          ');
 
 const jsonLd = {
@@ -243,8 +242,10 @@ const html = `<!doctype html>
         ${moreCredits}
       </div>
       <div class="entry-group more-credits second-tier reveal" id="more-artists">
-        <h3 class="label slate subhead">More artists</h3>
-        ${secondTier}
+        <details>
+          <summary><h3 class="label slate subhead">More artists <span class="fold" aria-hidden="true">+</span></h3></summary>
+          ${secondTier}
+        </details>
       </div>${laterProjectGroups}
     </section>
 
@@ -257,9 +258,6 @@ const html = `<!doctype html>
         <div class="notes-text">
           ${notes}
         </div>
-        <dl class="facts">
-          ${facts}
-        </dl>
       </div>
     </section>
 

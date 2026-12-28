@@ -60,6 +60,8 @@ Nothing is copied here or into the deployed site. If the owner takes an image do
 | --- | --- | --- |
 | Boreta's credit | Portrait from his About page, cropped square; the photographer is not recorded | `i0.wp.com` (boreta.net) |
 | LATASHÁ's and Black Dave's credits | Portraits from their Prospect pages, cropped square; the photographers are not recorded | `i0.wp.com` (Prospect's file storage) |
+| VÉRITÉ's credit | Spotify artist image; the photographer is not recorded | `i.scdn.co` (Spotify) |
+| Jahmel Reynolds's credit | Portrait from his Bio page, cropped square; the photographer is not recorded | `i0.wp.com` (byjah.art) |
 | TRACE, in Documentaries | Photo of TRACE singing, from her Prospect page, cropped square; the photographer is not recorded | `i0.wp.com` (Prospect's file storage) |
 | Jamee Cornelia's credit | Portrait from her Prospect page, cropped square; the photographer is not recorded | `i0.wp.com` (Prospect's file storage) |
 | New Wave, in Projects | Cover of the film's score album (If This Then Records) | `is1-ssl.mzstatic.com` (Apple Music) |
