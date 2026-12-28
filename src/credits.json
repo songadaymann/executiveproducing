@@ -961,14 +961,24 @@
       "name": "Andy Compton",
       "role": "Executive Producer",
       "work": "The Rurals",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "discipline": "House producer, DJ, musician",
+      "base": "Bristol, by way of Devon, UK",
+      "bio": "Andy Compton is a house and soul producer, DJ, and multi-instrumentalist, and the mastermind of The Rurals, who have been mixing live playing with deep house since 1994. He has released more than 50 albums under his own name and with The Rurals, many of them on Peng, the label he founded, and its offshoot Peng Africa champions up-and-coming South African producers. The Rhythm of Nature, his 2026 album with South African artist Shamrock, was made over a month at Peng’s studio in Devon.",
       "backed": null,
-      "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "source": "https://therurals.bandcamp.com/album/the-rhythm-of-nature",
+      "links": {
+        "X": "https://x.com/andycompton",
+        "Bandcamp": "https://andycompton.bandcamp.com",
+        "The Rurals": "https://therurals.bandcamp.com",
+        "SoundCloud": "https://soundcloud.com/andycompton"
+      },
+      "embed": {
+        "type": "bandcamp",
+        "id": "album=2189553646",
+        "title": "The Rhythm of Nature, by The Rurals & Shamrock"
+      },
+      "imageUrl": "https://i0.wp.com/f4.bcbits.com/img/0031967765_10.jpg?resize=480,480&ssl=1",
+      "imageAlt": "Andy Compton in red mirrored sunglasses and wooden beads under a blue sky"
     },
     {
       "slug": "jahmel-reynolds",
@@ -995,28 +1005,43 @@
       "name": "Raven Trammell",
       "role": "Executive Producer",
       "work": "Culture Shift",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "discipline": "Filmmaker, photographer, speaker",
+      "base": "Los Angeles, CA",
+      "bio": "Raven Trammell is a filmmaker, photographer, and former college point guard, known to many as Raven50MM. Raven founded Culture Shift, an independent media studio that creates and amplifies Black and Brown stories to show the next generation what’s possible. Its work spans original media, media education for young people, and art, including Tiny Black Jesus, a small 3D-printed figure of Jesus with locs.",
       "backed": null,
-      "source": null,
-      "links": {},
+      "source": "https://byraventrammell.substack.com/p/ive-been-building-let-me-reintroduce",
+      "links": {
+        "Instagram": "https://www.instagram.com/cultureshiftxyz/",
+        "Substack": "https://byraventrammell.substack.com",
+        "YouTube": "https://www.youtube.com/@cultureshiftxyz"
+      },
       "embed": null,
-      "image": null
+      "imageUrl": "https://substackcdn.com/image/fetch/w_640,h_640,c_fill,g_auto,f_jpg/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50008503-f22e-4b1e-a352-4f8cb79128b3_1122x1122.jpeg",
+      "imageAlt": "Raven Trammell in black glasses and a Culture Shift cap"
     },
     {
       "slug": "alex-purdy",
       "name": "Alex Purdy",
       "role": "Executive Producer",
-      "work": "Pre-Season",
-      "discipline": null,
-      "base": null,
-      "bio": null,
+      "work": "Preseason Training",
+      "discipline": "Artist, music producer",
+      "base": "Washington, DC",
+      "bio": "Alex Purdy is an artist and music producer who came to music by way of basketball. Her debut album, Preseason Training (2023), is about that first love and what it takes to chase a passion with no guarantee it will work out. She has followed it with singles including “Way Out Here,” “budget cuts,” and “get out of bed.”",
       "backed": null,
-      "source": null,
-      "links": {},
-      "embed": null,
-      "image": null
+      "source": "https://alexpurdymusic.com/",
+      "links": {
+        "Website": "https://alexpurdymusic.com",
+        "Instagram": "https://www.instagram.com/alexpurdymusic/",
+        "YouTube": "https://www.youtube.com/channel/UCWwu72U-iWsFF5oLvwlfU3A",
+        "TikTok": "https://www.tiktok.com/@alexpurdymusic"
+      },
+      "embed": {
+        "type": "spotify",
+        "id": "artist/1WU00zgpnVwdYc7MC57rMS",
+        "title": "Alex Purdy on Spotify"
+      },
+      "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebff0620b854882105b39ea1c6",
+      "imageAlt": "Alex Purdy looking at the camera, in a teal-tinted portrait"
     },
     {
       "slug": "heno",
